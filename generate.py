@@ -26,6 +26,17 @@ def esc(s):
     return html.escape(s or "")
 
 
+def short_update(summary, limit=340):
+    """最近一次更新只留几句：summary 完整保留（一般 300 字左右），超长时在句号/分号处断开，changes 明细不上页面。"""
+    s = (summary or "").strip()
+    if len(s) <= limit:
+        return s
+    cut = max(s.rfind("。", 0, limit), s.rfind("；", 0, limit))
+    if cut > 0:
+        return s[: cut + 1] + "…"
+    return s[:limit].rstrip() + "…"
+
+
 def render_provider(p):
     model_ids = ""
     if p.get("modelIds"):
@@ -76,8 +87,7 @@ def main():
         )
 
     last = data.get("lastRun", {})
-    summary = last.get("summary", "")
-    changes = last.get("changes", "")
+    summary = short_update(last.get("summary", ""))
     generated = data.get("generatedAt", "")
 
     page = """<!DOCTYPE html>
@@ -116,6 +126,10 @@ h2{font-size:20px;margin:0 0 4px}
 .verified{margin-top:8px;font-size:12px;color:var(--muted)}
 .update{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:14px 16px;margin-top:24px;font-size:14px}
 .update h2{font-size:16px}
+.promo{background:#eff6ff;border:1px solid #bfdbfe;border-radius:12px;padding:14px 16px;margin-top:16px;font-size:14px}
+.promo h2{font-size:16px;margin:0 0 8px}
+.promo .links{display:flex;flex-wrap:wrap;gap:8px}
+.promo a{display:inline-block;background:#fff;border:1px solid #bfdbfe;border-radius:999px;padding:6px 14px;color:var(--accent);text-decoration:none;font-size:14px}
 footer{margin-top:36px;border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--muted)}
 footer a{color:var(--accent)}
 </style>
@@ -127,7 +141,8 @@ footer a{color:var(--accent)}
 <p><span class="badge">每天 08:00 / 20:00 左右更新</span><span class="badge">数据更新于 %s</span></p>
 </div></header>
 <main><div class="wrap">
-<div class="update"><h2>最近一次更新</h2><p>%s</p><p>%s</p></div>
+<div class="update"><h2>最近一次更新</h2><p>%s</p></div>
+<div class="promo"><h2>更多来自 Appstoy</h2><div class="links"><a href="https://appstoy.com/" target="_blank" rel="noopener">博客 · appstoy.com</a><a href="https://www.youtube.com/@appstoy_Official" target="_blank" rel="noopener">YouTube 频道</a><a href="https://x.com/appstoyOfficial" target="_blank" rel="noopener">X · @appstoyOfficial</a><a href="https://api.appstoy.com/dashboard" target="_blank" rel="noopener">appstoy官方AI中转站</a></div></div>
 %s
 <footer>
 <p>防坑提醒：免费额度随时会变，注册前以各家官网价格页为准；不要把敏感内容发给免费中转渠道；任何“共享 key”“扫码领 key”都不要用。</p>
@@ -151,7 +166,6 @@ document.querySelectorAll('.chip').forEach(function(btn){
 """ % (
         esc(generated),
         esc(summary),
-        esc(changes),
         "\n".join(sections),
     )
 
