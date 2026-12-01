@@ -12,6 +12,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA_PATH = os.path.join(HERE, "data.json")
 OUT_PATH = os.path.join(HERE, "index.html")
 
+# 点击计数 Worker（Cloudflare Worker + KV，见同目录 worker.js）。
+# 部署后填入实际地址，如 "https://free-models-go.xxx.workers.dev"；
+# 留空时页面不显示点击数、不统计，点击链接保持直链——同步任务可安全照常跑。
+WORKER_BASE = "https://free-models-go.appstoy.workers.dev"
+
 CATEGORIES = [
     ("top", "首选", "已在官网核对、真正免费可用的渠道，先从这里挑。"),
     ("tight", "限额较紧", "能用，但限额小或速度慢，适合轻量试用。"),
@@ -46,6 +51,9 @@ def render_provider(p):
             for mid in p["modelIds"].split("·")
         )
         model_ids = '<div class="row"><span class="label">模型 ID</span><span class="chips">%s</span></div>' % chips
+    clicks = ""
+    if WORKER_BASE:
+        clicks = '<div class="clicks">点击 <span class="click-count" data-u="%s">–</span> 次</div>' % esc(p["url"])
     return (
         '<article class="card">'
         '<div class="card-head"><h3>%s</h3><a class="go" href="%s" target="_blank" rel="noopener">去注册 ↗</a></div>'
@@ -55,6 +63,7 @@ def render_provider(p):
         '<div class="row"><span class="label">注册条件</span><span>%s</span></div>'
         '<div class="note">%s</div>'
         '<div class="verified">核对于 %s</div>'
+        '%s'
         "</article>"
         % (
             esc(p["name"]),
@@ -65,6 +74,7 @@ def render_provider(p):
             esc(p["signup"]),
             esc(p["note"]),
             esc(p["verifiedOn"]),
+            clicks,
         )
     )
 
@@ -89,6 +99,25 @@ def main():
     last = data.get("lastRun", {})
     summary = short_update(last.get("summary", ""))
     generated = data.get("generatedAt", "")
+
+    # 点击计数 JS：WORKER_BASE 为空时不注入，页面与原来完全一致。
+    worker_js = ""
+    if WORKER_BASE:
+        worker_js = """
+// 点击计数：点“去注册”时用 beacon 向 Worker 记一次数；页面加载时读回各渠道点击数。
+var WORKER_BASE = "%s";
+document.querySelectorAll('a.go').forEach(function(a){
+  a.addEventListener('click', function(){
+    try { navigator.sendBeacon(WORKER_BASE + '/count', JSON.stringify({url: a.getAttribute('href')})); } catch(e){}
+  });
+});
+fetch(WORKER_BASE + '/stats').then(function(r){ return r.json(); }).then(function(stats){
+  document.querySelectorAll('.click-count').forEach(function(el){
+    var n = stats[el.getAttribute('data-u')];
+    el.textContent = (typeof n === 'number' ? n : 0);
+  });
+}).catch(function(){});
+""" % WORKER_BASE
 
     page = """<!DOCTYPE html>
 <html lang="zh-CN">
@@ -124,6 +153,7 @@ h2{font-size:20px;margin:0 0 4px}
 .chip.copied{background:#dcfce7;border-color:#86efac}
 .note{margin-top:10px;font-size:13px;color:#374151;background:#f8fafc;border-left:3px solid #cbd5e1;padding:8px 10px;border-radius:0 8px 8px 0}
 .verified{margin-top:8px;font-size:12px;color:var(--muted)}
+.clicks{margin-top:6px;font-size:12px;color:var(--muted)}
 .update{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:14px 16px;margin-top:24px;font-size:14px}
 .update h2{font-size:16px}
 .promo{background:#eff6ff;border:1px solid #bfdbfe;border-radius:12px;padding:14px 16px;margin-top:16px;font-size:14px}
@@ -160,6 +190,7 @@ document.querySelectorAll('.chip').forEach(function(btn){
     function fallback(){ var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(e){} document.body.removeChild(ta); }
   });
 });
+%s
 </script>
 </body>
 </html>
@@ -167,6 +198,7 @@ document.querySelectorAll('.chip').forEach(function(btn){
         esc(generated),
         esc(summary),
         "\n".join(sections),
+        worker_js,
     )
 
     with open(OUT_PATH, "w", encoding="utf-8") as f:
