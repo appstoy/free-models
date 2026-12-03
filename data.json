@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T09:14:37+08:00",
+  "generatedAt": "2026-12-03T20:41:37+08:00",
   "lastRun": {
-    "changes": "在册更新 5 项：Openference 免费模型换了一款——OFL-26B-Uncensored-Free 已不在官方免费页与价目表，改为 Inkling-2-Mini-Uncensored-Free（免费至 2026-12-31）；GLM-5.3-Flash-Free 仍为 2026-12-04 到期，无续期公告，12-04/12-05 需复核是否下线。OpenCode Console 免费池轮换：Beam Free 下架、Tidepool Alpha Free 加入，总数仍 11 个，全部限时免费。UnoRouter 官方统计上调为 309+ 模型、175 个免费、53+ 上游（上次 283+/147/48+），deepseek-v4.1-flash:free 仍在。xplabs 免费清单无变化，仅付费无审查版 DeepSeek V4.1 Flash 1017 降价（标价 $0.23/$0.90、促销 $0.11/$0.45）。NVIDIA NIM 仍无 DeepSeek 免费端点，glm-5.3-flash 本轮首次在官方 /v1/models 列表中直接证实仍在。其余 7 家（SandBase、TokenRouter、Runcrate、OrcaRouter、Numes、UnleashedAPI、Token Harbor）无变化。新收录 16 家：MegaSeek（每天 100M tokens，运营方不明已标注）、CleanAPIs（每月 0.5M tokens，聚合站标注可疑已标注）、Router9（每月 10,000 credits）、Inferbase（每月 5,000 次请求）、Scaleway（一次性 1M tokens，绑卡口径冲突已标注）、Routeway（每天 200 请求）、Moark（每天 100 次）、SEA-LION（每用户 10 RPM）、PLaMo（Free 档输入输出用于训练）、讯飞星火（个人认证免费包）、天翼云息壤（新用户 2500 万 tokens/2 周）、百川（¥80 赠金）、阿里云百炼（每模型 100 万 tokens/90 天，细则来自官方社区）、NFlashX（免费档 2 RPM，仅限前 100 账号）、Vectoree（$5 迎新金）、Wallaby（$0.50 试用金）。新排除 6 家：TeamoRouter（所谓 Free 实为 99.9% 折扣且须先充值 $5）、AEON AI Gateway（仅限候补名单前 100 名）、nsoredapi（需关注 X 账号解锁）、dsh-our-free-model（安全性不明无法证实）、Deepgram 与 ElevenLabs（免费属实但纯语音、无文本 LLM）。留待下轮：ModelScope 与百度千帆（官方页未能直开、证据不足）、LLM7.io、AgentRouter、ElectronHub 等。提醒：Openference GLM 免费 12-04 到期、UnleashedAPI 免费档 12-15 结束、Packet.ai 免费至 12-16，均无续期公告；X 因云端 403 未直接巡查。",
-    "finishedAt": "2026-12-03T01:04:32.712Z",
-    "summary": "2026-12-03 晨间核对完成：在册 12 家中 Openference 换免费模型（OFL-26B 下线、Inkling 2 Mini 加入，GLM 明天 12-04 到期无续期）、OpenCode 免费池轮换（Beam 下架、Tidepool 加入）、UnoRouter 统计上调至 309+/175/53+、xplabs 仅付费无审查版降价、NVIDIA NIM 证实 glm-5.3-flash 仍在，其余 7 家无变化；新收录 16 家（MegaSeek、CleanAPIs、Router9、Inferbase、Scaleway、Routeway、Moark、SEA-LION、PLaMo、讯飞星火、天翼云息壤、百川、阿里云百炼、NFlashX、Vectoree、Wallaby），新排除 6 家（TeamoRouter、AEON AI Gateway、nsoredapi、dsh-our-free-model、Deepgram、ElevenLabs）；ModelScope 与百度千帆证据不足留待下轮。"
+    "changes": "在册更新 1 项：UnoRouter 官方统计下调为 289+ 模型、156 个免费、133 个付费、49+ 上游（晨间 309+/175/53+），免费模型数减少 19 个，原因官方未说明；deepseek-v4.1-flash:free 仍在官方 /v1/models 免费列表中。新收录 3 家：TrustedRouter（前 100 万 tokens 免费、无需信用卡，官方免费页核实）；Groq（Free 档 gpt-oss-120b/20b 与 Qwen3.8-27B，每模型 30 RPM、1000 请求/天、8000 TPM、200000 tokens/天，官方限速页核实）；Google Gemini API（AI Studio 免费档，Gemini 2.5 Flash/Flash-Lite/Pro 与 Gemini 3 Flash 预览输入输出 $0，官方定价页核实；免费档内容会被用于改进产品）。新排除 1 家：LLM7.io（官网只有按量付费、$5 起充，无任何免费层/赠金；此前 100K tokens/24h 的免费额度官方文档已不再公布）。其余 11 家在册渠道（SandBase、TokenRouter、Runcrate、OrcaRouter、NVIDIA NIM、Numes、OpenCode Console、xplabs、Openference、UnleashedAPI、Token Harbor）无变化。提醒：Openference GLM 5.3 Flash Free 2026-12-04 到期、无续期公告，明日复核是否下线；UnleashedAPI Free 档 2026-12-15 结束；Packet.ai 免费至 2026-12-16、Perplexity Orchestrator API 免费至 2026-12-15，均无续期公告。X 因云端 403 未直接巡查，以网页搜索索引覆盖，未见 X 来源新线索；ModelScope、百度千帆、AgentRouter、ElectronHub、SubQ Savant 等证据不足，继续留待。",
+    "finishedAt": "2026-12-03T12:13:22.690Z",
+    "summary": "2026-12-03 晚间核对完成：在册 12 家中仅 UnoRouter 统计下调（289+/156/49+，免费 DeepSeek 仍在），其余 11 家无变化；新收录 TrustedRouter、Groq、Google Gemini API 3 家（均经官方页核实），新排除 LLM7.io；Openference GLM 免费明日 12-04 到期、无续期公告。"
   },
   "providers": [
     {
@@ -91,7 +91,7 @@
       "modelIds": "deepseek-v4.1-flash:free",
       "limits": "约 1 请求/分钟/模型；自报成功率偏低、延迟高",
       "signup": "注册即可",
-      "note": "2026-12-03 复核：deepseek-v4.1-flash:free 仍在官方 /v1/models 免费列表中（deepseek-v4.1-flash-1017 仍只有付费版）；官方统计上调为 309+ 模型、175 个免费、53+ 上游（12-02 为 283+ / 147 / 48+）；列表在列不等于此刻可调通，上游限流仍是常态；部分上游会保留提示词或用于训练，账号设置拒绝后该模型不可用。",
+      "note": "2026-12-03 晚间复核：deepseek-v4.1-flash:free 仍在官方 /v1/models 免费列表中（1M 上下文；deepseek-v4.1-flash-1017 仍只有付费版）；官方首页统计下调为 289+ 模型、156 个免费、133 个付费、49+ 上游（晨间为 309+ / 175 / 53+），免费模型数减少 19 个，原因官方未说明；列表在列不等于此刻可调通，上游限流仍是常态；部分上游会保留提示词或用于训练，账号设置拒绝后该模型不可用。",
       "verifiedOn": "2026-12-03"
     },
     {
@@ -1401,6 +1401,61 @@
       "limits": "Free 档每月 10,000 credits，约 10,000 字符 v4 TTS",
       "signup": "注册即可",
       "note": "排除：免费属实，但纯语音（TTS/STT），无文本 LLM；且免费档无商用许可、发布须署名。本轮环境 elevenlabs.io 官网被策略屏蔽未能直开，以聚合站行 + 多家第三方复核官价为准，下轮换环境直开官网定价页复核。2026-12-03 聚合目录发现。",
+      "verifiedOn": "2026-12-03"
+    },
+    {
+      "category": "onetime",
+      "name": "Perplexity Orchestrator API",
+      "url": "https://docs.perplexity.ai/docs/orchestrator/models",
+      "models": "DeepSeek V4.1 Flash · GLM 5.3 Flash",
+      "modelIds": "perplexity/deepseek-v4.1-flash · perplexity/glm-5.3-flash",
+      "limits": "$0 输入/输出/缓存读，至 2026-12-15；每组织每模型 1,000,000 TPM、5,000,000 TPH，超限报 429，不转付费",
+      "signup": "注册 Perplexity API 账号并创建 API key；是否需绑卡官方未明说",
+      "note": "官方文档 2026-12-02 更新：2026-12-15 前两款模型 $0；DeepSeek V4.1 Flash 262K 上下文，适合修 bug 与终端操作；GLM 5.3 Flash 100 万上下文，适合前端任务；接口 https://api.perplexity.ai/orchestrator/v1，兼容 OpenAI/Anthropic 格式；开权重模型 Tier 0 即可用。12-15 后复核是否恢复收费。",
+      "verifiedOn": "2026-12-03"
+    },
+    {
+      "category": "onetime",
+      "name": "TrustedRouter",
+      "url": "https://trustedrouter.com/free-llm-api",
+      "models": "trustedrouter/cheap 路由至最便宜模型（当日最便宜表含 GLM-5.3 Flash、gpt-oss-20b 等）",
+      "modelIds": "trustedrouter/cheap",
+      "limits": "前 100 万 tokens 免费；之后按上游价 +5.5% 平台费（最低 1¢/1M tokens），无订阅、无月费",
+      "signup": "注册即可，无需信用卡；在控制台建 key",
+      "note": "官方免费页原文 \"Your first tokens are free: up to 1 million, with no card.\"；网关为可验证的 attested 路由、控制面不接触提示词内容，但上游仍按各自条款处理内容；600+ 模型、100+ 上游。2026-12-03 聚合目录巡查发现、官方免费页核对后收录。",
+      "verifiedOn": "2026-12-03"
+    },
+    {
+      "category": "top",
+      "name": "Groq",
+      "url": "https://console.groq.com/docs/rate-limits",
+      "models": "gpt-oss-120b · gpt-oss-20b · Qwen3.8-27B（另有 Whisper 语音转写、Llama Prompt Guard 等）",
+      "modelIds": "openai/gpt-oss-120b · openai/gpt-oss-20b · qwen/qwen3.8-27b",
+      "limits": "免费档每模型 30 RPM、1000 请求/天、8000 TPM、200000 tokens/天，按组织计；超限报 429",
+      "signup": "GroqCloud 注册取 key",
+      "note": "官方限速页 Free Plan 档数字；无 DeepSeek 模型，免费聊天模型为 gpt-oss 与 Qwen3.8-27B；官方公开页未写明 Free 档是否需绑卡，aifree.dev 2026-11-29 人工核对为无需信用卡。2026-12-03 聚合目录巡查发现、官方限速页核对后收录。",
+      "verifiedOn": "2026-12-03"
+    },
+    {
+      "category": "top",
+      "name": "Google Gemini API（AI Studio）",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "models": "Gemini 2.5 Flash · Gemini 2.5 Flash-Lite · Gemini 2.5 Pro · Gemini 3 Flash（预览）· Gemma 4（以官方定价页各模型 Free Tier 栏为准）",
+      "modelIds": "gemini-2.5-flash · gemini-2.5-flash-lite · gemini-2.5-pro · gemini-3-flash-preview",
+      "limits": "Free 档输入/输出 $0；各模型免费档 RPM/RPD/TPD 见官方限速页；RPD 于太平洋时间午夜重置、按项目计",
+      "signup": "Google 账号在 AI Studio 取 key 即可；aifree.dev 2026-11-28 人工核对为无需信用卡",
+      "note": "官方定价页原文 \"Start building free of charge\"、Free 档 \"Free input & output tokens\"；Gemini 2.5 Flash-Lite 定价页 Free Tier 栏写 \"Free of charge\"；Gemini 4 Carbon/Neon 明确不在免费档；免费档内容会被用于改进产品（定价页 Free 卡片原文 \"Content used to improve our products\"）。2026-12-03 聚合目录巡查发现、官方定价页与限速页核对后收录。",
+      "verifiedOn": "2026-12-03"
+    },
+    {
+      "category": "excluded",
+      "name": "LLM7.io",
+      "url": "https://llm7.io",
+      "models": "DeepSeek 等（按量付费，无免费模型）",
+      "modelIds": "",
+      "limits": "无免费层；$5 起充、按量计费",
+      "signup": "注册后须充值 $5 起",
+      "note": "排除：官网首页只有按量付费（\"Top up from $5 and pay as you go\"，模型卡片均为付费价 $0.07/$0.20、$0.25/$0.45、$0.50/$1.50 每 1M tokens），\"Usage is billed at the applicable model rates and is subject to available balance\"，无任何免费层/赠金；此前 100,000 tokens/24h 的免费额度官方文档已不再公布（freellmapi.link 2026-11-30 更新）。2026-12-03 官方首页核对。",
       "verifiedOn": "2026-12-03"
     }
   ]
