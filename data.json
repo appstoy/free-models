@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T09:16:42+08:00",
+  "generatedAt": "2026-12-05T20:41:37+08:00",
   "lastRun": {
-    "changes": "在册更新 4 项：Openference：GLM-5.3-Flash-Free 已于 2026-12-04 结束并从免费列表移除；DeepSeek-V4.1-Flash-1017-Free 免费期由 2026-12-31 延至 2027-01-31；新增 Qwen4-35B-A3B-Uncensored-Free，免费至 2026-12-11；Inkling 仍至 2026-12-31。OpenCode Console：免费池 11→13，新增 Tinsel Alpha、Tidepool Alpha、SubQ Savant 1.4 Free，Nemotron 3 Ultra Free 已移除，Beam Free 仍不在。UnoRouter：首页统计 295+ 模型/158 免费/137 付费更新为 299+/159/140，deepseek-v4.1-flash:free 仍 $0。NVIDIA NIM：DeepSeek 免费端点仍未恢复，免费托管端点新增 Nemotron 3.5 Super VL / Lightning。新收录 3 家：CrowLLM（79 个 :free 模型，Discord 登录无卡）、Lightning AI Model APIs（官方称最多 40M 免费 tokens 起步，注册得 5 credits）、Inferway（去审查版 Qwen3.8 27B 每天免费 1.5M tokens）。新排除 4 家：FreeLLMAPI（自托管聚合器、无自有额度）、BlazeAPI（免费模型需余额 ≥550K tokens，无法证实注册即得）、Vercel AI Gateway（免费额度需先绑卡）、ACLIDE（项目已结束、注册关闭）。其余指定渠道（SandBase、TokenRouter、Runcrate、OrcaRouter、Numes、xplabs、UnleashedAPI、Token Harbor）无变化。提醒：UnleashedAPI 2026-12-15、Packet.ai 2026-12-16、Perplexity Orchestrator API 2026-12-15、Openference Inkling 2026-12-31 到期，均无续期公告。",
-    "finishedAt": "2026-12-05T00:57:14.954Z",
-    "summary": "2026-12-05 晨间核对完成：12 家指定渠道中 4 家有变化——Openference GLM 免费已于 12 月 4 日结束、DeepSeek 延至 2027 年 1 月 31 日并新增 Qwen4；OpenCode 免费池 11→13；UnoRouter 免费模型 158→159；NVIDIA NIM 新增 Nemotron 3.5 免费端点（DeepSeek 仍无）。新收录 3 家（CrowLLM、Lightning AI Model APIs、Inferway），新排除 4 家（FreeLLMAPI、BlazeAPI、Vercel AI Gateway、ACLIDE）。其余指定渠道无变化。"
+    "changes": "TokenRouter：免费模型 ID 更正为 deepseek/deepseek-v4.1-flash-1017-free，官方模型页标 $0.0000 输入/输出。UnoRouter：首页统计 299+ 模型、159 个免费变为 293+、153 个免费（付费仍 140 个）；deepseek-v4.1-flash:free 仍 $0，新增 deepseek-v4.1-flash-1017:free、deepseek-flash:free、deepseek-v4-pro-0813:free 等 :free 别名，但本轮多个免费模型显示 Busy（上游限流）。xplabs：目录页 DeepSeek V4.1 Flash 与 1017 仍标 Free；补充隐私提示——第三方核查称免费档内容可能进入数据授权计划用于训练。Felo API Platform：$0 模型 20→21 个，新增 Decider 系列等；官方页再次明确零余额可调、负余额才拦。Packet.ai：免费至 2026-12-16 不变、无续期；补充官方条款排除中国（含香港）、澳门等受限地区。新收录 LinkModel：新用户 $1 免费 Credits，无卡、无需充值（官方博客证实）。新排除 Guts AI：社媒称免费 3 天至 12-08，官网实为预付费网关、最低充值 Rp 10,000 或 1 USDT。其余指定渠道（SandBase、Runcrate、OrcaRouter、NVIDIA NIM、Numes、OpenCode、Openference、UnleashedAPI、Token Harbor）无变化；聚合目录 aifree.dev、llmperks.com、freellmapi.link 近两日无新平台；Perplexity Orchestrator（至 12-15）、Inception Mercury（12-28 停服）均无续期消息。",
+    "finishedAt": "2026-12-05T12:10:59.182Z",
+    "summary": "2026-12-05 晚间核对完成：12 家指定渠道中 2 家有变化——TokenRouter 免费模型 ID 更正为 deepseek-v4.1-flash-1017-free；UnoRouter 首页统计 299+/159 免费变为 293+/153 免费，新增多个 :free 别名但多显示 Busy；其余 10 家无变化，到期项均无续期消息。新收录 LinkModel（新用户 $1 免卡体验金），新排除 Guts AI（社媒称免费 3 天，官网实为预付费）；Felo $0 模型 20→21 个且零余额可调再次证实，xplabs 补充免费档数据授权隐私提示，Packet.ai 补充受限地区条款。"
   },
   "providers": [
     {
@@ -25,8 +25,8 @@
       "modelIds": "deepseek/deepseek-v4.1-flash-1017-free · nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "limits": "输入输出 $0；免费算力有限，稳定性与并发不保证",
       "signup": "用原有账号和 key，只换成带 -free 的模型 ID",
-      "note": "节日优惠，未公布结束日期，随时可能停；“充 8 得 2”活动已于 2026-11-30 23:59 PT 结束（官方活动规则页），与免费模型无关；另有第二个免费模型 Nemotron 3 Nano Omni 30B 推理版。",
-      "verifiedOn": "2026-12-01"
+      "note": "2026-12-05 复核：免费模型 ID 为 deepseek/deepseek-v4.1-flash-1017-free，官方模型页标输入/输出 $0.0000 每 1M tokens（在册旧 ID deepseek/deepseek-v4.1-flash:free 已更正）；另有 Nemotron 3 Nano Omni 30B 推理版 :free。节日优惠，未公布结束日期，随时可能停；“充 8 得 2”活动已于 2026-11-30 23:59 PT 结束（官方活动规则页），与免费模型无关。",
+      "verifiedOn": "2026-12-05"
     },
     {
       "category": "top",
@@ -87,11 +87,11 @@
       "category": "top",
       "name": "UnoRouter",
       "url": "https://unorouter.com",
-      "models": "DeepSeek V4.1 Flash · V4 Pro · Chat",
-      "modelIds": "deepseek-v4.1-flash:free",
-      "limits": "约 1 请求/分钟/模型；自报成功率偏低、延迟高；免费模型 159 个（官网首页统计）",
+      "models": "DeepSeek V4.1 Flash :free · V4.1 Flash 1017 :free · V4 Pro :free · deepseek-flash :free 等",
+      "modelIds": "deepseek-v4.1-flash:free · deepseek-v4.1-flash-1017:free · deepseek-flash:free · deepseek-v4-pro-0813:free",
+      "limits": "约 1 请求/分钟/模型；自报成功率偏低、延迟高；免费模型 153 个（官网首页统计）",
       "signup": "GitHub / Discord / 邮箱注册，无需信用卡",
-      "note": "2026-12-05 核实：deepseek-v4.1-flash:free 仍为 $0 输入/$0 输出，1M 上下文；首页统计更新为 299+ 模型、159 个免费、140 个付费（上轮 295+/158/137）。列表在列不等于此刻可调通，上游限流仍是常态；部分上游会保留提示词或用于训练，账号设置拒绝后该模型不可用。",
+      "note": "2026-12-05 晚间复核：首页统计变为 293+ 模型、153 个免费、140 个付费（晨间为 299+/159/140）；deepseek-v4.1-flash:free 仍为 $0、1M 上下文，另新增 deepseek-v4.1-flash-1017:free、deepseek-flash:free、deepseek-v4-pro-0813:free 等多个 :free 别名，但本轮查看时多个免费模型显示 Busy（上游限流）；部分上游会保留提示词或用于训练，账号设置拒绝后该模型不可用。",
       "verifiedOn": "2026-12-05"
     },
     {
@@ -102,8 +102,8 @@
       "modelIds": "deepseek/deepseek-v4.1-flash-1017-free",
       "limits": "免费版 $0；核心模型共享每天 1M tokens、10 RPM、250K TPM（00:00 UTC 重置）",
       "signup": "注册后需临时 $1 银行卡验证（会退还，不计入余额）才能解锁免费/促销模型",
-      "note": "官方定价页 Free 核心只含 GPT-6 Luna、DeepSeek V4.1 Flash、Clef；目录页 DeepSeek V4.1 Flash 1017 本轮改标 Free（此前为 100% off），另有 Claude Haiku 5.5、DeepSeek V4 Flash、Qwen3.8 27B 标 $0/100% off，与定价页口径不一致，视为限时促销、未证实为长期免费，未计入免费清单。无审查版 DeepSeek V4.1 Flash 1017 现标价 $0.23/$0.90 每 1M tokens、50% off 促销价 $0.11/$0.45（2026-12-02 时为标价 $0.30/$1.20、促销约 $0.225/$0.90）。平台即 Experiential Labs，未公布免费结束日期。",
-      "verifiedOn": "2026-12-04"
+      "note": "官方定价页 Free 核心只含 GPT-6 Luna、DeepSeek V4.1 Flash、Clef；目录页 DeepSeek V4.1 Flash 1017 标 Free，另有 Claude Haiku 5.5、DeepSeek V4 Flash、Qwen3.8 27B 标 $0/100% off，与定价页口径不一致，视为限时促销、未证实为长期免费，未计入免费清单。无审查版 DeepSeek V4.1 Flash 1017 现标价 $0.23/$0.90 每 1M tokens、50% off 促销价 $0.11/$0.45。平台即 Experiential Labs，未公布免费结束日期。2026-12-05 复核：目录页 DeepSeek V4.1 Flash 与 1017 仍标 Free；第三方核查（2026-12-01 读官方隐私页）称免费档内容可能进入数据授权计划、去标识化后用于训练或授权第三方，敏感内容慎用。",
+      "verifiedOn": "2026-12-05"
     },
     {
       "category": "onetime",
@@ -234,8 +234,8 @@
       "modelIds": "DeepSeek-V4.1-Flash-NVFP4 · MiniMax-M3.1-Flash · Qwen2.5-1.5B-Instruct",
       "limits": "全部输入/输出 token $0，免费至 2026-12-16，之后按量计费",
       "signup": "注册即可，无需信用卡；需手机验证",
-      "note": "官方页确认免费至 2026-12-16，之后 DeepSeek $0.23 输入 / $0.85 输出每 1M tokens；OpenAI 兼容，base URL https://api.packet.ai/v1；131K 上下文。2026-11-29 社媒巡查发现、官网核对后收录。",
-      "verifiedOn": "2026-11-29"
+      "note": "官方页确认免费至 2026-12-16，之后 DeepSeek $0.23 输入 / $0.85 输出每 1M tokens；OpenAI 兼容，base URL https://api.packet.ai/v1；131K 上下文。2026-12-05 聚合目录核对：免费至 2026-12-16 不变、无续期消息；官方条款排除中国（含香港）、澳门等受限地区用户。2026-11-29 社媒巡查发现、官网核对后收录。",
+      "verifiedOn": "2026-12-05"
     },
     {
       "category": "onetime",
@@ -483,12 +483,12 @@
       "category": "tight",
       "name": "Felo API Platform",
       "url": "https://openapi.felo.ai/free-llm-api",
-      "models": "ERNIE 5.5 Flash Preview · Gemma 4 26B · Ling 3.2 Flash · Nemotron 3 Ultra · Nemotron 3.5 Lightning/Super VL · Flint/Flint 1.1 · Inkling 2 Small · Toolcall 等 20 个 $0 模型",
+      "models": "ERNIE 5.5 Flash Preview · Gemma 4 26B · Ling 3.2 Flash · Nemotron 3 Ultra · Nemotron 3.5 Lightning/Super VL · Flint/Flint 1.1 · Inkling 2 Small · Toolcall 等 21 个 $0 模型",
       "modelIds": "",
       "limits": "$0 模型零余额可调（负余额会拦）；每日 token 数未公布；免费额度限时限量，部分 $0 模型为限时试用、价格随时可变",
       "signup": "注册建 key 即可，无需信用卡；充值 $1 起（可选）",
-      "note": "2026-12-04 官方页证实零余额不拦免费模型请求（此前 2026-11-30 排除依据是旧指南要求正余额，现已失效），故由已排除移回在册；$0 清单实时变动，当前无 DeepSeek V4.1 Flash 与 GLM 5.3 Flash 在列，试用随时可结束；中继网关。",
-      "verifiedOn": "2026-12-04"
+      "note": "2026-12-05 复核：官方免费页（实时目录）$0 模型 20→21 个，新增 Decider 系列、Dots3-Note Preview、LFM3-1.7B、Recraft V4.1 Flash V2 等；页面再次明确零余额不拦免费模型请求、负余额才拦（聚合目录转述的旧指南“须正余额”已过时）；当前仍无 DeepSeek V4.1 Flash 与 GLM 5.3 Flash 在列，试用随时可结束；中继网关。",
+      "verifiedOn": "2026-12-05"
     },
     {
       "category": "excluded",
@@ -1599,6 +1599,28 @@
       "limits": "项目已结束，无免费额度",
       "signup": "注册已关闭",
       "note": "排除：官网定价页首行明文“The ACLIDE project has ended. Sign-ups and purchases are closed.”已付订阅全额退款；FreeLLMAPI 等聚合目录仍列其免费档，属过期信息，勿再收录。",
+      "verifiedOn": "2026-12-05"
+    },
+    {
+      "category": "onetime",
+      "name": "LinkModel",
+      "url": "https://www.linkmodel.ai/blog/deepseek-v4-1-flash-free-api",
+      "models": "DeepSeek V4.1 Flash 1017 · GPT · Claude · Seedance 等",
+      "modelIds": "deepseek-v4-flash",
+      "limits": "新用户一次性 $1 免费 Credits，用完按量付费；DeepSeek V4.1 Flash 1017 $0.24 输入/$0.96 输出每 1M tokens（官方峰值价 8 折）",
+      "signup": "注册即得 $1，无需信用卡、无需充值",
+      "note": "官方博客确认新用户注册后自动得 $1 Credits，无卡、无需充值；$0 最低消费、$0 月费；默认零留存；$1 只够尝鲜，不是永久免费 DeepSeek，用完按量计费。2026-12-05 社媒巡查与官方博客核对后收录。",
+      "verifiedOn": "2026-12-05"
+    },
+    {
+      "category": "excluded",
+      "name": "Guts AI",
+      "url": "https://gutsai.id/",
+      "models": "DeepSeek V4.1 Flash 1017 等 35+ 模型",
+      "modelIds": "",
+      "limits": "无免费档；预付费，最低充值 Rp 10,000 或 1 USDT",
+      "signup": "注册后需充值才能取 key 调用",
+      "note": "排除：社媒（2026-12-05）称 deepseek-v4.1-flash-1017:free 免费 3 天至 12-08，官网首页全文无免费档条款，流程为登录→充值→取 key，FAQ 明确预付费、最小充值 Rp 10,000 或 1 USDT。",
       "verifiedOn": "2026-12-05"
     }
   ]
