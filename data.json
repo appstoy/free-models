@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T20:41:37+08:00",
+  "generatedAt": "2026-12-06T09:14:09+08:00",
   "lastRun": {
-    "changes": "TokenRouter：免费模型 ID 更正为 deepseek/deepseek-v4.1-flash-1017-free，官方模型页标 $0.0000 输入/输出。UnoRouter：首页统计 299+ 模型、159 个免费变为 293+、153 个免费（付费仍 140 个）；deepseek-v4.1-flash:free 仍 $0，新增 deepseek-v4.1-flash-1017:free、deepseek-flash:free、deepseek-v4-pro-0813:free 等 :free 别名，但本轮多个免费模型显示 Busy（上游限流）。xplabs：目录页 DeepSeek V4.1 Flash 与 1017 仍标 Free；补充隐私提示——第三方核查称免费档内容可能进入数据授权计划用于训练。Felo API Platform：$0 模型 20→21 个，新增 Decider 系列等；官方页再次明确零余额可调、负余额才拦。Packet.ai：免费至 2026-12-16 不变、无续期；补充官方条款排除中国（含香港）、澳门等受限地区。新收录 LinkModel：新用户 $1 免费 Credits，无卡、无需充值（官方博客证实）。新排除 Guts AI：社媒称免费 3 天至 12-08，官网实为预付费网关、最低充值 Rp 10,000 或 1 USDT。其余指定渠道（SandBase、Runcrate、OrcaRouter、NVIDIA NIM、Numes、OpenCode、Openference、UnleashedAPI、Token Harbor）无变化；聚合目录 aifree.dev、llmperks.com、freellmapi.link 近两日无新平台；Perplexity Orchestrator（至 12-15）、Inception Mercury（12-28 停服）均无续期消息。",
-    "finishedAt": "2026-12-05T12:10:59.182Z",
-    "summary": "2026-12-05 晚间核对完成：12 家指定渠道中 2 家有变化——TokenRouter 免费模型 ID 更正为 deepseek-v4.1-flash-1017-free；UnoRouter 首页统计 299+/159 免费变为 293+/153 免费，新增多个 :free 别名但多显示 Busy；其余 10 家无变化，到期项均无续期消息。新收录 LinkModel（新用户 $1 免卡体验金），新排除 Guts AI（社媒称免费 3 天，官网实为预付费）；Felo $0 模型 20→21 个且零余额可调再次证实，xplabs 补充免费档数据授权隐私提示，Packet.ai 补充受限地区条款。"
+    "changes": "UnoRouter：首页统计 293+ 模型、153 个免费变为 297+、157 个免费（付费仍 140 个）；deepseek-v4.1-flash:free 已恢复可用、不在 Busy 区，其余三个 :free 仍 Busy。新收录 Kado：Managed Free key 推理费 $0（Azure 托管，底层 DeepSeek V4.1 Flash 1017），每用户每天 200/1,000 次请求、40 万/200 万有效 tokens、60 RPM，广告资助模式（商业意图对话会插入赞助商报价），仅限有终端用户的消费级应用。新排除 siBoi：官网为按量付费网关，token 包 Rp 5,000 起，注册第一步即买包，无免费档。Guts AI 维持排除：官方社媒 12-05 海报称免费 3 天至 12-08，12-06 再核官网仍无免费条款、预付费最低充值 Rp 10,000 或 1 USDT。Aedoxy 维持排除：12-05 Threads 又称 bansos 组 4 模型 $0，官网仍只有付费套餐、无免费注册路径。Numes 目录页仍在更新但本轮抓取丢失模型名，未能逐项证实四个模型是否仍免费，暂按无变化处理。其余指定渠道（SandBase、TokenRouter、Runcrate、OrcaRouter、NVIDIA NIM、OpenCode、xplabs、Openference、UnleashedAPI、Token Harbor）无变化；聚合目录 aifree.dev、llmperks.com、freellmapi.link 12 月 4–6 日无新渠道；临近到期六项均无续期公告。",
+    "finishedAt": "2026-12-06T00:54:01.497Z",
+    "summary": "2026-12-06 晨间核对完成：12 家指定渠道中仅 UnoRouter 有变化——首页统计升至 297+ 模型、157 个免费，deepseek-v4.1-flash:free 已恢复可用；其余 11 家无变化，临近到期项（Perplexity 12-15、Packet.ai 12-16、Inception 12-28、Qiniu 与 Junie Lite 12-31、Openference Qwen4 12-11）均无续期消息。新收录 Kado（广告资助的 Managed Free key，底层 DeepSeek V4.1 Flash 1017），新排除 siBoi（纯付费网关）；Guts AI 与 Aedoxy 的新一轮社媒免费说法经官网复核仍不成立，维持排除。"
   },
   "providers": [
     {
@@ -89,10 +89,10 @@
       "url": "https://unorouter.com",
       "models": "DeepSeek V4.1 Flash :free · V4.1 Flash 1017 :free · V4 Pro :free · deepseek-flash :free 等",
       "modelIds": "deepseek-v4.1-flash:free · deepseek-v4.1-flash-1017:free · deepseek-flash:free · deepseek-v4-pro-0813:free",
-      "limits": "约 1 请求/分钟/模型；自报成功率偏低、延迟高；免费模型 153 个（官网首页统计）",
+      "limits": "约 1 请求/分钟/模型；自报成功率偏低、延迟高；免费模型 157 个（官网首页统计）",
       "signup": "GitHub / Discord / 邮箱注册，无需信用卡",
-      "note": "2026-12-05 晚间复核：首页统计变为 293+ 模型、153 个免费、140 个付费（晨间为 299+/159/140）；deepseek-v4.1-flash:free 仍为 $0、1M 上下文，另新增 deepseek-v4.1-flash-1017:free、deepseek-flash:free、deepseek-v4-pro-0813:free 等多个 :free 别名，但本轮查看时多个免费模型显示 Busy（上游限流）；部分上游会保留提示词或用于训练，账号设置拒绝后该模型不可用。",
-      "verifiedOn": "2026-12-05"
+      "note": "2026-12-06 复核：首页统计变为 297+ 模型、157 个免费、140 个付费（上轮 293+/153/140）；deepseek-v4.1-flash:free 仍为 $0、1M 上下文，且已恢复可用、不在 Busy 区；deepseek-v4.1-flash-1017:free、deepseek-flash:free、deepseek-v4-pro-0813:free 仍免费但仍在 Busy 区（上游限流）；部分上游会保留提示词或用于训练，账号设置拒绝后该模型不可用。",
+      "verifiedOn": "2026-12-06"
     },
     {
       "category": "conditional",
@@ -476,8 +476,8 @@
       "modelIds": "",
       "limits": "无免费额度",
       "signup": "选包并付款",
-      "note": "排除：社媒称注册选 BANSOS 组可领 $10 共享免费额度，官网核对只有付费订阅包（周付 Rp12.000 起，月付 $10/$14/$20），注册流程就是选包付款，首页无任何免费额度。",
-      "verifiedOn": "2026-11-30"
+      "note": "排除：社媒称注册选 BANSOS 组可领 $10 共享免费额度，官网核对只有付费订阅包（周付 Rp12.000 起，月付 $10/$14/$20），注册流程就是选包付款，首页无任何免费额度。2026-12-06 再核：官方 Threads（12-05）又称 bansos 组 4 个模型 $0、500 用户共享 8–10 亿 token 池，官网仍只有付费套餐、无免费注册路径，所谓免费模型须先付费买套餐才能调用。",
+      "verifiedOn": "2026-12-06"
     },
     {
       "category": "tight",
@@ -1620,8 +1620,30 @@
       "modelIds": "",
       "limits": "无免费档；预付费，最低充值 Rp 10,000 或 1 USDT",
       "signup": "注册后需充值才能取 key 调用",
-      "note": "排除：社媒（2026-12-05）称 deepseek-v4.1-flash-1017:free 免费 3 天至 12-08，官网首页全文无免费档条款，流程为登录→充值→取 key，FAQ 明确预付费、最小充值 Rp 10,000 或 1 USDT。",
-      "verifiedOn": "2026-12-05"
+      "note": "排除：官方社媒（2026-12-05 Instagram/Threads 海报）称 deepseek-v4.1-flash-1017:free 免费 3 天至 12-08 00:00 WIB，但 2026-12-06 再核官网首页仍无免费档条款，流程为登录→充值→取 key，FAQ 明确预付费、最小充值 Rp 10,000 或 1 USDT；海报限免无官网条款支撑，不收录，维持排除。",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "category": "conditional",
+      "name": "Kado",
+      "url": "https://kado.so/docs",
+      "models": "kado（DeepSeek V4.1 Flash 1017）· kado-overflow（DeepSeek V4 Flash）",
+      "modelIds": "kado · kado-overflow",
+      "limits": "每用户每天 200 次软上限/1,000 次硬上限请求，40 万/200 万有效 tokens，60 RPM、最多 5 并发，00:00 UTC 重置",
+      "signup": "注册并创建 commercial workspace，建 Managed Free key 即可，无需信用卡",
+      "note": "广告资助模式：有商业意图的对话会把赞助商报价插入模型上下文，工作室分 70% 净广告收入；面向有终端用户的消费级应用，不适合批量/定时抓取；Managed Free key 推理费 $0、跑在 Azure AI Foundry；OpenAI 兼容，base URL https://api.kado.so/v1；未公布结束日期。2026-12-06 社媒巡查发现、官方文档核对后收录。",
+      "verifiedOn": "2026-12-06"
+    },
+    {
+      "category": "excluded",
+      "name": "siBoi",
+      "url": "https://siboi.dev",
+      "models": "DeepSeek V4.1 Flash 等",
+      "modelIds": "",
+      "limits": "无免费档；token 包 Rp 5,000 起，按量付费",
+      "signup": "注册后先买 token 包（QRIS/USDT）",
+      "note": "排除：官网首页即为按量付费网关（token 包 Rp 5,000 起，QRIS/USDT 付款），注册流程第一步就是买 token 包，全站无免费档；社媒截图亦只显示付费 token 包。",
+      "verifiedOn": "2026-12-06"
     }
   ]
 }
