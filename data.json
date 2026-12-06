@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T09:14:09+08:00",
+  "generatedAt": "2026-12-06T20:41:37+08:00",
   "lastRun": {
-    "changes": "UnoRouter：首页统计 293+ 模型、153 个免费变为 297+、157 个免费（付费仍 140 个）；deepseek-v4.1-flash:free 已恢复可用、不在 Busy 区，其余三个 :free 仍 Busy。新收录 Kado：Managed Free key 推理费 $0（Azure 托管，底层 DeepSeek V4.1 Flash 1017），每用户每天 200/1,000 次请求、40 万/200 万有效 tokens、60 RPM，广告资助模式（商业意图对话会插入赞助商报价），仅限有终端用户的消费级应用。新排除 siBoi：官网为按量付费网关，token 包 Rp 5,000 起，注册第一步即买包，无免费档。Guts AI 维持排除：官方社媒 12-05 海报称免费 3 天至 12-08，12-06 再核官网仍无免费条款、预付费最低充值 Rp 10,000 或 1 USDT。Aedoxy 维持排除：12-05 Threads 又称 bansos 组 4 模型 $0，官网仍只有付费套餐、无免费注册路径。Numes 目录页仍在更新但本轮抓取丢失模型名，未能逐项证实四个模型是否仍免费，暂按无变化处理。其余指定渠道（SandBase、TokenRouter、Runcrate、OrcaRouter、NVIDIA NIM、OpenCode、xplabs、Openference、UnleashedAPI、Token Harbor）无变化；聚合目录 aifree.dev、llmperks.com、freellmapi.link 12 月 4–6 日无新渠道；临近到期六项均无续期公告。",
-    "finishedAt": "2026-12-06T00:54:01.497Z",
-    "summary": "2026-12-06 晨间核对完成：12 家指定渠道中仅 UnoRouter 有变化——首页统计升至 297+ 模型、157 个免费，deepseek-v4.1-flash:free 已恢复可用；其余 11 家无变化，临近到期项（Perplexity 12-15、Packet.ai 12-16、Inception 12-28、Qiniu 与 Junie Lite 12-31、Openference Qwen4 12-11）均无续期消息。新收录 Kado（广告资助的 Managed Free key，底层 DeepSeek V4.1 Flash 1017），新排除 siBoi（纯付费网关）；Guts AI 与 Aedoxy 的新一轮社媒免费说法经官网复核仍不成立，维持排除。"
+    "changes": "UnoRouter：首页统计 297+/157 个免费变为 294+/155 个免费（付费 140→139）；截至 2026-12-06 20:09，deepseek-v4.1-flash:free 等 12 个 DeepSeek :free 进入 Busy 区（临时限流，可自动恢复），deepseek-v4-flash:free 可用。MegaSeek：官网并发上限由 5 个改为 3 个，其余（每天 100M tokens、10 RPM、200K 上下文、无卡）未变。Numes：目录统计更新于 12-05、仍有 $0 行，但抓取丢失模型名，未能逐项证实四个模型是否仍免费。Guts AI（维持排除）：官网周用量榜证实 deepseek-v4.1-flash-1017:free 确实在跑（周 3.7B tokens），但取 key 仍须先充值 Rp 10,000 或 1 USDT。SandBase、TokenRouter、Runcrate、OrcaRouter、NVIDIA NIM、OpenCode Zen、xplabs、Openference、UnleashedAPI、Token Harbor 均无变化；聚合目录 aifree.dev、llmperks.com、freellmapi.link 12 月 4–6 日无可收录的新渠道；社媒新线索中 FreeModel、DemonRoute 均已在册/已排除，未重复收录。",
+    "finishedAt": "2026-12-06T12:11:02.730Z",
+    "summary": "2026-12-06 晚间核对完成：12 家指定渠道中 11 家无变化，仅 UnoRouter 有变化——首页统计降至 294+ 模型、155 个免费，deepseek-v4.1-flash:free 等 12 个 DeepSeek :free 当晚处于 Busy（临时限流，非结束）；MegaSeek 并发上限由 5 改为 3；Numes 目录仍有 $0 行但逐项确认缺口依旧；Guts AI 免费模型确在跑但取 key 仍须先充值，维持排除。Openference Qwen4（12-11 到期）与 UnleashedAPI Free 档（12-15 终止）均无续期消息。"
   },
   "providers": [
     {
@@ -69,8 +69,8 @@
       "modelIds": "",
       "limits": "限时免费，未公布结束时间",
       "signup": "注册并验证邮箱后在后台拿 API key；无需信用卡",
-      "note": "合作方 amazee 提供；部分模型成功率和速度参差，适合尝鲜；限时免费，未公布结束日期。免费需验证邮箱；提示词会到达服务方（可用 :e2ee 或 data_collection deny 限制）。2026-12-02 复核：目录页仍显示有 $0 模型、统计更新于当日 00:00，但页面抓取无法逐项确认四个模型是否仍免费，结束日期未公布。",
-      "verifiedOn": "2026-12-02"
+      "note": "2026-12-06 晚间复核：目录页统计更新于 12-05，仍有输入/输出/缓存均为 Free 的行，免费未取消；但页面抓取丢失模型名，未能逐项证实四个模型是否仍免费（与上轮相同缺口，需下次实测或调官方 /models 接口复核）。合作方 amazee 提供；部分模型成功率和速度参差，适合尝鲜；限时免费，未公布结束日期。免费需验证邮箱；提示词会到达服务方（可用 :e2ee 或 data_collection deny 限制）。",
+      "verifiedOn": "2026-12-06"
     },
     {
       "category": "conditional",
@@ -89,9 +89,9 @@
       "url": "https://unorouter.com",
       "models": "DeepSeek V4.1 Flash :free · V4.1 Flash 1017 :free · V4 Pro :free · deepseek-flash :free 等",
       "modelIds": "deepseek-v4.1-flash:free · deepseek-v4.1-flash-1017:free · deepseek-flash:free · deepseek-v4-pro-0813:free",
-      "limits": "约 1 请求/分钟/模型；自报成功率偏低、延迟高；免费模型 157 个（官网首页统计）",
+      "limits": "约 1 请求/分钟/模型；自报成功率偏低、延迟高；免费模型 155 个（官网首页统计）",
       "signup": "GitHub / Discord / 邮箱注册，无需信用卡",
-      "note": "2026-12-06 复核：首页统计变为 297+ 模型、157 个免费、140 个付费（上轮 293+/153/140）；deepseek-v4.1-flash:free 仍为 $0、1M 上下文，且已恢复可用、不在 Busy 区；deepseek-v4.1-flash-1017:free、deepseek-flash:free、deepseek-v4-pro-0813:free 仍免费但仍在 Busy 区（上游限流）；部分上游会保留提示词或用于训练，账号设置拒绝后该模型不可用。",
+      "note": "2026-12-06 晚间复核：首页统计变为 294+ 模型、155 个免费、139 个付费（上轮 297+/157/140）；截至当晚 20:09（北京时间），deepseek-v4.1-flash:free、deepseek-v4.1-flash-1017:free、deepseek-flash:free、deepseek-v4-pro-0813:free 等 12 个 DeepSeek :free 均处于 Busy 区（上游限流，官方称限额解除后自动恢复，不等于免费结束），deepseek-v4-flash:free 目前可用；:free 仍为 $0、约每模型每分钟 1 请求。部分上游会保留提示词或用于训练，账号设置拒绝后该模型不可用。",
       "verifiedOn": "2026-12-06"
     },
     {
@@ -1167,10 +1167,10 @@
       "url": "https://megaseek.dev",
       "models": "DeepSeek V4.1 Flash",
       "modelIds": "deepseek-v4.1-flash",
-      "limits": "每天 100M tokens，00:00 UTC 重置；10 RPM；同时 5 个请求；200K 上下文",
+      "limits": "每天 100M tokens，00:00 UTC 重置；10 RPM、最多 3 并发；200K 上下文",
       "signup": "注册取 key 即可，无需信用卡",
-      "note": "⚠ 运营方完全不明：官网无公司名、无团队、无地址、无条款/隐私页；FAQ 称提示词不落盘，只保留邮箱、key 哈希和每日 token 计数。第三方 2026-12-02 实测称额度数字属实，并提醒前身同类服务 100milionseek（已在排除区，域名不同）11 月曾因基建问题限制新注册。额度极大但随时可能变卦/消失，别传敏感内容，别做唯一依赖。2026-12-03 社媒巡查发现、官网核对后收录。",
-      "verifiedOn": "2026-12-03"
+      "note": "2026-12-06 晚间复核官网：每天 100M tokens、10 RPM、200K 上下文、$0、无卡均未变；并发上限由原记录的 5 个改为 3 个（官网 Limits 区）。⚠ 运营方完全不明：官网无公司名、无团队、无地址、无条款/隐私页；FAQ 称提示词不落盘，只保留邮箱、key 哈希和每日 token 计数。额度极大但随时可能变卦/消失，别传敏感内容，别做唯一依赖。注意与已排除的 100milionseek 是两个不同站点，别混淆。",
+      "verifiedOn": "2026-12-06"
     },
     {
       "category": "tight",
@@ -1620,7 +1620,7 @@
       "modelIds": "",
       "limits": "无免费档；预付费，最低充值 Rp 10,000 或 1 USDT",
       "signup": "注册后需充值才能取 key 调用",
-      "note": "排除：官方社媒（2026-12-05 Instagram/Threads 海报）称 deepseek-v4.1-flash-1017:free 免费 3 天至 12-08 00:00 WIB，但 2026-12-06 再核官网首页仍无免费档条款，流程为登录→充值→取 key，FAQ 明确预付费、最小充值 Rp 10,000 或 1 USDT；海报限免无官网条款支撑，不收录，维持排除。",
+      "note": "排除：官方社媒（2026-12-05 Instagram/Threads 海报）称 deepseek-v4.1-flash-1017:free 免费 3 天至 12-08 00:00 WIB；2026-12-06 再核官网：首页周用量榜第 1 名确为该 :free 模型（周 3.7B tokens），说明免费模型确实在跑，但开户流程仍为登录→充值→取 key，FAQ 明确预付费、最小充值 Rp 10,000 或 1 USDT，首页无免费档条款——拿 key 须先充值，维持排除。",
       "verifiedOn": "2026-12-06"
     },
     {
