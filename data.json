@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T20:41:37+08:00",
+  "generatedAt": "2026-12-07T09:14:32+08:00",
   "lastRun": {
-    "changes": "UnoRouter：首页统计 297+/157 个免费变为 294+/155 个免费（付费 140→139）；截至 2026-12-06 20:09，deepseek-v4.1-flash:free 等 12 个 DeepSeek :free 进入 Busy 区（临时限流，可自动恢复），deepseek-v4-flash:free 可用。MegaSeek：官网并发上限由 5 个改为 3 个，其余（每天 100M tokens、10 RPM、200K 上下文、无卡）未变。Numes：目录统计更新于 12-05、仍有 $0 行，但抓取丢失模型名，未能逐项证实四个模型是否仍免费。Guts AI（维持排除）：官网周用量榜证实 deepseek-v4.1-flash-1017:free 确实在跑（周 3.7B tokens），但取 key 仍须先充值 Rp 10,000 或 1 USDT。SandBase、TokenRouter、Runcrate、OrcaRouter、NVIDIA NIM、OpenCode Zen、xplabs、Openference、UnleashedAPI、Token Harbor 均无变化；聚合目录 aifree.dev、llmperks.com、freellmapi.link 12 月 4–6 日无可收录的新渠道；社媒新线索中 FreeModel、DemonRoute 均已在册/已排除，未重复收录。",
-    "finishedAt": "2026-12-06T12:11:02.730Z",
-    "summary": "2026-12-06 晚间核对完成：12 家指定渠道中 11 家无变化，仅 UnoRouter 有变化——首页统计降至 294+ 模型、155 个免费，deepseek-v4.1-flash:free 等 12 个 DeepSeek :free 当晚处于 Busy（临时限流，非结束）；MegaSeek 并发上限由 5 改为 3；Numes 目录仍有 $0 行但逐项确认缺口依旧；Guts AI 免费模型确在跑但取 key 仍须先充值，维持排除。Openference Qwen4（12-11 到期）与 UnleashedAPI Free 档（12-15 终止）均无续期消息。"
+    "changes": "TokenRouter：「充 8 得 2」续期至 2026-12-31 23:59 PT（上轮 11-30 已结束，现为新一期，依据官方活动规则页），免费模型未变。UnoRouter：首页统计 294+/155 免费升至 304+/163 免费；DeepSeek :free Busy 区 12 个减至 10 个，deepseek-v4.1-flash:free 已恢复可用，新增 deepseek-v4.1-flash-1017:free 可用。新收录：Kob AI（每天免费 1M tokens DeepSeek V4.1 Flash，无需充值，官网首页核实）、Free Pi（终端 CLI 每日免费额度，GitHub 登录、无卡，会话数据可能用于训练）。新排除：OpenScale AI（所谓 $100 免费额度实为首充赠金，须先充值）、Smarts Proxy Cloud（公开共享 key、无注册入口）。Hetzner Inference API 免费实验 2026-12-08 结束，记为 dead。其余 10 家指定渠道（SandBase、Runcrate、OrcaRouter、NVIDIA NIM、Numes、OpenCode Zen、xplabs、Openference、UnleashedAPI、Token Harbor）无变化；Openference Qwen4 仍定于 12-11 到期、UnleashedAPI Free 档仍定于 12-15 终止，均无延期；Numes 逐项证实缺口依旧。聚合目录 aifree.dev、llmperks.com、freellmapi.link 12 月 4–7 日无新增可收录平台；社媒组误报的 FortyTwo、Experiential Labs、AMD Radeon Cloud、Kilo Gateway、Perplexity Orchestrator 均已在册，未重复收录。",
+    "finishedAt": "2026-12-07T00:54:14.119Z",
+    "summary": "2026-12-07 晨间核对完成：12 家指定渠道中 10 家无变化，TokenRouter「充 8 得 2」续期至 12-31，UnoRouter 首页统计升至 304+ 模型、163 个免费且 deepseek-v4.1-flash:free 已恢复可用；社媒巡查新收录 Kob AI、Free Pi，新排除 OpenScale AI、Smarts Proxy Cloud，Hetzner 免费实验 12-08 结束记为 dead；Numes 逐项证实缺口依旧。"
   },
   "providers": [
     {
@@ -25,8 +25,8 @@
       "modelIds": "deepseek/deepseek-v4.1-flash-1017-free · nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "limits": "输入输出 $0；免费算力有限，稳定性与并发不保证",
       "signup": "用原有账号和 key，只换成带 -free 的模型 ID",
-      "note": "2026-12-05 复核：免费模型 ID 为 deepseek/deepseek-v4.1-flash-1017-free，官方模型页标输入/输出 $0.0000 每 1M tokens（在册旧 ID deepseek/deepseek-v4.1-flash:free 已更正）；另有 Nemotron 3 Nano Omni 30B 推理版 :free。节日优惠，未公布结束日期，随时可能停；“充 8 得 2”活动已于 2026-11-30 23:59 PT 结束（官方活动规则页），与免费模型无关。",
-      "verifiedOn": "2026-12-05"
+      "note": "2026-12-07 复核：免费模型仍为 deepseek/deepseek-v4.1-flash-1017-free，官方模型页标输入/输出 $0.0000 每 1M tokens；另有 Nemotron 3 Nano Omni 30B 推理版 :free。「充 8 得 2」已续期至 2026-12-31 23:59 PT（上轮 2026-11-30 已结束，现为新一期，依据官方活动规则页）。节日优惠，未公布结束日期，随时可能停。",
+      "verifiedOn": "2026-12-07"
     },
     {
       "category": "top",
@@ -89,10 +89,10 @@
       "url": "https://unorouter.com",
       "models": "DeepSeek V4.1 Flash :free · V4.1 Flash 1017 :free · V4 Pro :free · deepseek-flash :free 等",
       "modelIds": "deepseek-v4.1-flash:free · deepseek-v4.1-flash-1017:free · deepseek-flash:free · deepseek-v4-pro-0813:free",
-      "limits": "约 1 请求/分钟/模型；自报成功率偏低、延迟高；免费模型 155 个（官网首页统计）",
+      "limits": "约 1 请求/分钟/模型；自报成功率偏低、延迟高；免费模型 163 个（官网首页统计）",
       "signup": "GitHub / Discord / 邮箱注册，无需信用卡",
-      "note": "2026-12-06 晚间复核：首页统计变为 294+ 模型、155 个免费、139 个付费（上轮 297+/157/140）；截至当晚 20:09（北京时间），deepseek-v4.1-flash:free、deepseek-v4.1-flash-1017:free、deepseek-flash:free、deepseek-v4-pro-0813:free 等 12 个 DeepSeek :free 均处于 Busy 区（上游限流，官方称限额解除后自动恢复，不等于免费结束），deepseek-v4-flash:free 目前可用；:free 仍为 $0、约每模型每分钟 1 请求。部分上游会保留提示词或用于训练，账号设置拒绝后该模型不可用。",
-      "verifiedOn": "2026-12-06"
+      "note": "2026-12-07 复核：首页统计变为 304+ 模型、163 个免费、141 个付费（上轮 294+/155/139）。DeepSeek :free 的 Busy 区由 12 个减至 10 个：deepseek-v4.1-flash:free 已恢复可用，新增 deepseek-v4.1-flash-1017:free 可用，deepseek-v4-flash:free 仍可用；仍 Busy 的有 deepseek-flash:free、deepseek-v4-pro-0813:free、deepseek-v4-flash-0731:free 等 10 个（上游限流，官方称限额解除后自动恢复，不等于免费结束）。:free 仍为 $0、约每模型每分钟 1 请求。部分上游会保留提示词或用于训练，账号设置拒绝后该模型不可用。",
+      "verifiedOn": "2026-12-07"
     },
     {
       "category": "conditional",
@@ -1644,6 +1644,61 @@
       "signup": "注册后先买 token 包（QRIS/USDT）",
       "note": "排除：官网首页即为按量付费网关（token 包 Rp 5,000 起，QRIS/USDT 付款），注册流程第一步就是买 token 包，全站无免费档；社媒截图亦只显示付费 token 包。",
       "verifiedOn": "2026-12-06"
+    },
+    {
+      "category": "top",
+      "name": "Kob AI",
+      "url": "https://kob-ai.dev/",
+      "models": "DeepSeek V4.1 Flash",
+      "modelIds": "",
+      "limits": "每天免费 1M tokens 的 DeepSeek V4.1 Flash，无需充值",
+      "signup": "Google 登录注册",
+      "note": "2026-12-07 官网首页核实：原话 Free every day: 1M tokens of DeepSeek V4.1 Flash — no top-up needed；OpenAI 兼容 API；其余模型按量付费、充值 $5 起；泰国平台，支持 PromptPay 与税票。官网首页未公布 API 模型 ID，调用 ID 待核实。",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "conditional",
+      "name": "Free Pi",
+      "url": "https://freepi.ai/cli",
+      "models": "DeepSeek V4.1 Flash · GLM 5.3 Flash · Particle-1",
+      "modelIds": "",
+      "limits": "每日免费额度（具体数额官方未公布，每日重置）；超额后降速排队",
+      "signup": "GitHub 登录，无需信用卡；需 Node.js 22.15+，运行 npx free-pi-cli",
+      "note": "2026-12-07 官网核实：仅限终端 CLI 内使用，无 API key；终端展示广告；会话数据可能用于训练模型，勿传机密内容。模型列表由服务端下发、可随时变化。",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "dead",
+      "name": "Hetzner Inference API",
+      "url": "https://docs.hetzner.com/general/company-and-policy/experiments/inference/",
+      "models": "Qwen3.8 27B · Qwen3.6 35B",
+      "modelIds": "Qwen3.8-27B · Qwen/Qwen3.6-35B-A3B-FP8",
+      "limits": "实验期间每 key 每分钟 400 万输入 token、10 万输出 token、10 请求",
+      "signup": "已停止发放新实验 token",
+      "note": "免费实验将于 2026-12-08 结束（Hetzner 官方文档与 2026-11-04 致参与者邮件）；2026-12-01 已作为付费产品上线，无免费试用；Qwen 模型不在付费产品阵容内。",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "excluded",
+      "name": "OpenScale AI",
+      "url": "https://api.openscale.so/pricing",
+      "models": "DeepSeek V4.1 Flash · GLM 5.3 Flash",
+      "modelIds": "",
+      "limits": "无免费额度；充值 $5 起",
+      "signup": "注册后须充值",
+      "note": "排除：社媒称「最高 $100 免费额度」不实；官方定价页与条款写明 $100 是首充赠金（注册 7 天内首充 $250 才得 $100；充 $10 得 $2、$50 得 $15），新账号试用额度金额未公布，免费调用须先充值。",
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "category": "excluded",
+      "name": "Smarts Proxy Cloud",
+      "url": "https://api.smartsproxy.cloud/v1",
+      "models": "DeepSeek V4.1 Flash 1017 · GLM 5.4",
+      "modelIds": "deepseek-v4.1-flash-1017 · glm-5.4",
+      "limits": "无注册渠道、无公开免费额度",
+      "signup": "无注册入口",
+      "note": "排除：Threads 帖子直接公开共享 API key 与 base URL，无注册入口、非正规渠道；共享 key 随时可失效或被滥用，有安全风险，不应收录。",
+      "verifiedOn": "2026-12-07"
     }
   ]
 }
