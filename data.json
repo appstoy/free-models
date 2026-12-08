@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T09:14:10+08:00",
+  "generatedAt": "2026-12-08T20:41:15+08:00",
   "lastRun": {
-    "changes": "SandBase：默认免费限速由“30 RPM”更正为 20 次/分钟 + 每天 200 次（官方限速文档），单次充值 $10 后 60 次/分钟 + 每天 2,000 次。OpenCode Zen：免费池 13→12 个，tidepool-alpha-free 已下架。UnoRouter：免费模型 157→166 个（首页统计；接口实测 167 个 :free）；上轮“1017:free 变 Busy”本轮无法证实（无公开逐模型状态页），仅保留高峰繁忙提示。NVIDIA NIM：确认 DeepSeek V4.1 Flash 于 2026-11-16 到达 EOL（410 Gone），同批退役 Kimi K3、GLM 5.3、gpt-oss-20b 等；其余免费端点仍在。SubQ Savant：官网确认免费至 2026-12-13，仅剩 5 天。One AI API Key：条件收紧——API 调用现须 Verified Go（$5/月），免费只剩浏览器端 Chat/Code；免费模型 48→28 个，类别由首选降为条件档。Perplexity Orchestrator：补充门槛——开通须账户有已购买的 API credits，注册赠金不够用；免费仍至 2026-12-15，无延期。Packet.ai：补充提醒——2026-12-16 后计费自动开始，钱包可能扣到负数，不想付费须提前删 key。Hetzner：免费实验已于今日（2026-12-08）结束，无延期，已确认 dead。新收录 NoRefuse：DeepSeek V4.1 Flash 去审查版 $0，$0.10 免费额度，浏览器每天 10 次免登录试用，仅 2 个共享槽位。社媒与聚合站巡查：Kado、Nous Portal、Experiential Labs 均已在册，不重复收录；Guts AI、OpenScale AI、Smarts Proxy Cloud 已在排除区；aifree.dev、llmperks.com、freellmapi.link 在 12 月 4–8 日无新增可收录平台；UnleashedAPI 免费档 2026-12-15 停用、Inception 2026-12-28 停服、Openference Qwen4 2026-12-11 结束均无延期；“DeepSeek 官方免费延至 2027-01-31”不成立，该日期属于 Openference 的免费 DeepSeek 模型。其余指定渠道（TokenRouter、Runcrate、OrcaRouter、Numes、xplabs、Openference、UnleashedAPI、Token Harbor）无变化。",
-    "finishedAt": "2026-12-08T00:51:55.328Z",
-    "summary": "2026-12-08 晨间核对完成：12 家指定渠道中 SandBase 限速口径更正、OpenCode Zen 免费池减至 12 个、UnoRouter 免费数升至 166 个，其余 9 家无实质变化；One AI API Key 条件大幅收紧（API 须 $5/月 Verified Go，免费模型 48→28 个）；新收录 NoRefuse；Hetzner 免费实验今日到期，社媒与聚合站巡查无新增可收录平台、无新增排除。"
+    "changes": "UnoRouter：首页统计免费模型 166→150 个（总数 288），DeepSeek 两个 :free 仍 $0。新收录 3 家：AetherComputee（Free Tier 每月 50M tokens，每天手动领 5M，30 RPM，无卡）、Kyrune（免费每天 10 次请求、提示词 8K，无卡，主打角色扮演）、100milionseek（官方页核实每天 1 亿 tokens、5 RPM、无卡，由已排除改收录；运营方不明）。FreeModel：官方免费文档确认免费模型 8→5 个，GPT-6 Luna 等已出免费档。新排除 2 家：devseek.space（免费但提示词与回复会被存储并出售给第三方数据集买家）、UncensoredLabs（官网明确一次性充值 $3 起，无免费额度）。其余 11 家指定渠道无变化；Openference Qwen4 仍至 12-11、UnleashedAPI 免费档仍至 12-15。社媒与聚合站巡查：MegaSeek、FreeModel 已在册不重复；Synap、NovaRouter、Inpherio、Kado 官方页证据不足暂缓，ModelUXAI 无官网免费入口未建档；未核实线索均不收录。",
+    "finishedAt": "2026-12-08T12:11:39.467Z",
+    "summary": "2026-12-08 晚间核对完成：12 家指定渠道中仅 UnoRouter 免费数 166→150 个，其余无实质变化；新收录 AetherComputee、Kyrune 与 100milionseek（由已排除改收录），FreeModel 免费阵容 8→5 个，新排除 devseek.space 与 UncensoredLabs；社媒与聚合站巡查无其他可收录平台。"
   },
   "providers": [
     {
@@ -89,9 +89,9 @@
       "url": "https://unorouter.com",
       "models": "DeepSeek V4.1 Flash :free · V4.1 Flash 1017 :free · V4 Pro :free · deepseek-flash :free 等",
       "modelIds": "deepseek-v4.1-flash:free · deepseek-v4.1-flash-1017:free · deepseek-flash:free · deepseek-v4-pro-0813:free",
-      "limits": "约 1 请求/分钟/模型；自报成功率偏低、延迟高；免费模型 166 个（官网首页统计，2026-12-08；官方接口实测 167 个 :free）",
+      "limits": "约 1 请求/分钟/模型；自报成功率偏低、延迟高；免费模型 150 个（官网首页统计，2026-12-08 晚间；上轮 166 个）",
       "signup": "GitHub / Discord / 邮箱注册，无需信用卡",
-      "note": "2026-12-08 复核：首页统计变为 304 模型、166 个免费、138 个付费（上轮 296+、157 个免费）；官方 /v1/models 接口实测 333 条中有 167 个 :free。deepseek-v4.1-flash:free 与 deepseek-v4.1-flash-1017:free 均在目录中。:free 仍为 $0、约每模型每分钟 1 请求。上轮“1017:free 变 Busy”本轮无法证实也无法证伪（官方未提供公开的逐模型实时 Busy 指示），仅保留“高峰可能繁忙、换模型重试”提示。部分上游会保留提示词或用于训练，账号设置拒绝后该模型不可用。",
+      "note": "2026-12-08 晚间复核：首页统计变为 288 模型、150 个免费、138 个付费（上轮 304 模型、166 个免费）；deepseek-v4.1-flash:free 与 deepseek-v4.1-flash-1017:free 官方模型页仍标 $0/1M tokens。:free 仍为 $0、约每模型每分钟 1 请求。高峰可能繁忙、换模型重试。部分上游会保留提示词或用于训练，账号设置拒绝后该模型不可用。",
       "verifiedOn": "2026-12-08"
     },
     {
@@ -260,15 +260,15 @@
       "verifiedOn": "2026-11-29"
     },
     {
-      "category": "excluded",
+      "category": "top",
       "name": "100milionseek",
-      "url": "https://100milionseek.top",
+      "url": "https://100milionseek.top/",
       "models": "DeepSeek V4.1 Flash",
-      "modelIds": "",
-      "limits": "自称每天 100M token",
-      "signup": "只需邮箱",
-      "note": "排除：非官方 DeepSeek 中继（freellmapi.link 标注 Unofficial DeepSeek relay），不可收录。",
-      "verifiedOn": "2026-11-29"
+      "modelIds": "deepseek-v4.1-flash-free",
+      "limits": "每天 1 亿 tokens，00:00 UTC 重置；5 RPM、5 并发；198K 上下文、64K 最大输出",
+      "signup": "邮箱注册 + 人机验证，无需信用卡；免费注册每小时分批开放约 200 名额",
+      "note": "2026-12-08 官方页核实：免费档 $0，每天 1 亿 tokens、5 RPM/5 并发；付费 Pass（$1–$9/30 天）只提速不限额，免费档不强制付费。本轮由已排除改收录：此前因 freellmapi.link 标注 Unofficial DeepSeek relay 被排除，本轮官方页证实免费属实、无充值门槛。⚠ 运营方不明（无公司名/团队信息），第三方中继；官网称提示词不落盘（未独立证实），别传敏感内容。注意同运营方另有 devseek.space（数据池版，提示词会被存储出售），别混淆。",
+      "verifiedOn": "2026-12-08"
     },
     {
       "category": "excluded",
@@ -383,13 +383,13 @@
     {
       "category": "conditional",
       "name": "FreeModel",
-      "url": "https://freemodel.in/",
-      "models": "DeepSeek V4.1 Flash 1017 · GLM-5.3 Flash · Claude Haiku 5.5 · GPT-6 Luna · Grok 4.6/4.7 · Qwen 3.8 Omni Flash",
+      "url": "https://freemodel.in/docs/free-plan",
+      "models": "DeepSeek V4.1 Flash 1017 · GPT-6.2 Astra · Grok 4.7 · Claude Haiku 5.5 · GLM-5.3 Flash",
       "modelIds": "deepseek-v4.1-flash-1017",
-      "limits": "每月 1M tokens（30 天周期），8 个免费模型；30 RPM",
+      "limits": "每 30 天 100 万 tokens；30 RPM、400K TPM、3 并发（账户级）",
       "signup": "注册免卡，需一次性 Telegram 验证才能建 key",
-      "note": "第三方转售方，非官方渠道；aifree.dev 称无法证实请求真的到达原厂商，勿传敏感代码/数据；高负载时免费调用可能暂停。2026-11-30 社媒巡查发现、官网核对后收录。",
-      "verifiedOn": "2026-11-30"
+      "note": "2026-12-08 官方免费文档复核：免费模型由 8 个减至 5 个（GPT-6.2 Astra、Grok 4.7、Claude Haiku 5.5、GLM-5.3 Flash、DeepSeek V4.1 Flash 1017），GPT-6 Luna、Grok 4.6、Qwen 3.8 Omni Flash 已不在免费档；GPT-6.2 Astra 按 1.5× 计 token；高负载时免费调用可能暂停（503）。第三方转售方，非官方渠道；aifree.dev 称无法证实请求真的到达原厂商，勿传敏感代码/数据。",
+      "verifiedOn": "2026-12-08"
     },
     {
       "category": "tight",
@@ -1775,6 +1775,50 @@
       "limits": "$0.10 免费 API 额度用完即止；浏览器端每天 10 次免登录试用；免费模型仅 2 个共享槽位",
       "signup": "官网注册拿 key；浏览器端免登录每天 10 次试用",
       "note": "去审查（abliterated）模型服务，免费模型 deepseek-v4.1-flash-free 标价 $0，256K 上下文、16K 最大输出，仅 2 个共享槽位、稳定性未知；其余模型按 token 收费（$0.06/$0.20 每 1M tokens）。2026-12-07 Threads 巡查发现、官方 Hugging Face Space 核对后收录。",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "top",
+      "name": "AetherComputee",
+      "url": "https://aethercomputee.com",
+      "models": "DeepSeek V4.1 Flash · GLM 5.3 Flash · MiMo 2.6 Flash · GPT-6 Luna",
+      "modelIds": "deepseek-v4.1-flash · glm-5.3-flash · mimo-2.6-flash · gpt-6-luna",
+      "limits": "每月 50M tokens（控制台每天手动领 5M，午夜 IST 重置）；30 RPM、20–30 并发；200K 上下文",
+      "signup": "Google 登录即发 key，无需信用卡",
+      "note": "2026-12-08 聚合目录发现、官方页核实后收录：Free Tier $0/月，免费额度需每天手动领取；另有共享池模型（Claude Fable 5.2、GPT-6.2 Sol 等）走付费/共享额度，不计入免费。官方称不拿提示词训练公开模型；非 Power 档诊断日志保留 30 天。",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "tight",
+      "name": "Kyrune",
+      "url": "https://kyrune.com/models/deepseek-v4-flash-0731",
+      "models": "DeepSeek V4.1 Flash",
+      "modelIds": "deepseek-v4-flash-0731",
+      "limits": "免费账号每天 10 次请求（除 Kyrune Mini 外所有模型共享），提示词上限 8K；00:00 UTC 重置",
+      "signup": "注册后在 API dashboard 建 key（kammii- 开头），无需信用卡",
+      "note": "2026-12-08 官方模型页核实后收录（页面标注更新于 2026-12-07）：免费档每天仅 10 次请求、提示词 8K，主打角色扮演场景（JanitorAI/Chub/SillyTavern 接入），付费档上下文最高 1M。",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "excluded",
+      "name": "devseek",
+      "url": "https://devseek.space",
+      "models": "DeepSeek V4.1 Flash",
+      "modelIds": "deepseek-v4.1-flash-free",
+      "limits": "无 token 上限；并发 3 起，写代码可升至 10",
+      "signup": "邮箱 + 人机验证，需勾选四项数据授权才给 key",
+      "note": "排除：免费属实但以数据为代价——官网明确提示词、模型回复及工具调用会被存储，去标识化后出售给第三方数据集买家（含韩国境外买家），原始记录保留 30 天；无 key 即不同意此条件。与 100milionseek 同运营方、同模型同 API，但 100milionseek 为免费池（官网称不落盘），别混淆。",
+      "verifiedOn": "2026-12-08"
+    },
+    {
+      "category": "excluded",
+      "name": "UncensoredLabs",
+      "url": "https://uncensoredlabs.dev",
+      "models": "DeepSeek V4.1 Flash 1017 Abliterated · GLM 5.3 Abliterated 等",
+      "modelIds": "deepseek-v4.1-flash-1017-abliterated",
+      "limits": "无免费额度；一次性充值 $3 起",
+      "signup": "邮箱或匿名账号，需充值 $3 起才能用",
+      "note": "排除：官网首页明确起步需一次性充值 $3，之后按 token 预付费，无免费额度；freellmapi.link 所称新账号 $0.10 赠金与官网不符、且额度极小。模型均为无审查/abliterated 变体。",
       "verifiedOn": "2026-12-08"
     }
   ]
