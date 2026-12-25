@@ -1,120 +1,120 @@
 {
-  "generatedAt": "2026-12-22T20:41:31+08:00",
+  "generatedAt": "2026-12-25T09:14:18+08:00",
   "lastRun": {
-    "changes": "更新1家：UnoRouter目录207/104→213/104，DeepSeek当前仍无免费。新收录5家：Arka 1.0一次性100万tokens无卡；Quotum DeepSeek V4.1 Flash 1214去拒绝版10M tokens/天至2027-01-01、Discord领key；xKiro 43个免费模型500K tokens/天（Telegram验证后1M）；Wiro学生申请最高$200额度；Runware创业计划审核最高$1000起始credits。新排除3家：CosmosIn纯预付费无免费；LLMTR的EVREN须自备key且免费期已于2026-12-01结束；Suri Router仅社媒截图、无官方页可核。无渠道结束。",
-    "finishedAt": "2026-12-22T12:10:38.238Z",
-    "summary": "2026-12-22晚间核对：重点12家中11家与今早一致（SandBase仍$0 20/min·200/day、TokenRouter目录181仅2免费、Runcrate/UnleashedAPI仍无免费、OrcaRouter仍2免费、NVIDIA GLM仍免费端点、Numes、OpenCode Zen仍12个、xplabs、Openference仍3免费日期不变、Token Harbor大陆港澳仍不可用），仅UnoRouter目录207→213、免费仍104且当前无DeepSeek免费。社媒与聚合目录新核实收录Arka、Quotum、xKiro、Wiro、Runware，排除CosmosIn、LLMTR、Suri Router。"
+    "changes": "TokenRouter 183→187模型、免费仍2个；UnoRouter 221/109→216/105，deepseek-v4.1-flash:free仍非busy；xplabs免费DeepSeek由1017换为deepseek-flash-latest(1214)。新收录Kenari(tight)、Nutrient AI Gateway(conditional)、OakLM(onetime)、ZeroLimitAI(onetime)、60db(tight)；新排除Mancer(官方未证实)。SandBase、Runcrate、OrcaRouter、NVIDIA NIM、Numes、OpenCode Zen、Openference、UnleashedAPI、Token Harbor无变化。",
+    "finishedAt": "2026-12-25T00:50:34.625Z",
+    "summary": "2026-12-25晨间核对：重点12家中9家无变化，TokenRouter目录增至187、UnoRouter降至216/105、xplabs免费DeepSeek换代1214；社媒无新渠道，聚合目录新收录5家、新排除Mancer。"
   },
   "providers": [
     {
       "category": "top",
       "name": "SandBase",
       "url": "https://www.sandbase.ai/models/deepseek/deepseek-v4.1-flash-free",
-      "models": "DeepSeek V4.1 Flash (free)，1M上下文/384K最大输出，支持视觉、推理、函数调用",
+      "models": "DeepSeek V4.1 Flash (free)",
       "modelIds": "deepseek/deepseek-v4.1-flash:free",
-      "limits": "输入/输出均$0/1M tokens；官方限额文档称免费Bronze档20次/分钟、200次/天（UTC日重置），单笔充值≥$10的Silver档60/分钟、2000/天，≥$100的Gold档200/分钟、10000/天，超限429",
-      "signup": "注册SandBase账号、创建API key即可，官方页未要求充值才能用免费档",
-      "note": "2026-12-16晨间模型页仍标Available、$0.00/1M，未公布结束日期。限额口径变化：昨晚记30次/分钟，今天官方限额文档写Bronze 20/分钟+200/天，但官方llms-full.txt仍写30/分钟，内部矛盾，以服务端429为准。非DeepSeek官方免费档，价格/限速可随时变。",
-      "verifiedOn": "2026-12-16"
+      "limits": "$0/1M；Bronze 20/分钟200/天，Silver 60/2000，Gold 200/10000",
+      "signup": "注册建key，未要求充值",
+      "note": "12-24无变化，未公布结束日。去掉:free按付费计。",
+      "verifiedOn": "2026-12-24"
     },
     {
       "category": "top",
       "name": "TokenRouter",
       "url": "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1214-free/",
-      "models": "DeepSeek V4.1 Flash 1214 (free)、Nemotron 3 Nano Omni 30B A3B Reasoning (free)",
+      "models": "DeepSeek V4.1 Flash 1214 free、Nemotron Nano Omni free",
       "modelIds": "deepseek/deepseek-v4.1-flash-1214-free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-      "limits": "官方模型页输入/输出均$0.0000/1M tokens；官方未公布RPM/RPD上限与结束日期",
-      "signup": "注册TokenRouter账号、创建API key后使用该模型名",
-      "note": "2026-12-22官方目录由171增至181个模型，全页仍仅2个免费ID（1214-free与Nemotron free），均$0。官方未写限时，按随时可能恢复收费处理。",
-      "verifiedOn": "2026-12-22"
+      "limits": "$0/1M，未公布上限与结束日",
+      "signup": "注册建key",
+      "note": "12-25目录183→187模型，免费仍仅2个，均$0/1M，未公布限额与结束日。",
+      "verifiedOn": "2026-12-25"
     },
     {
       "category": "dead",
       "name": "Runcrate",
       "url": "https://www.runcrate.ai/pricing",
-      "models": "原免费层含DeepSeek V4.1 Flash、GLM 5.3 Flash等，官方免费页已下线",
-      "modelIds": "deepseek-ai/DeepSeek-V4.1-Flash、zai-org/GLM-5.3-Flash（原免费ID）",
-      "limits": "免费已结束：官方定价页112个模型预付余额付费，DeepSeek V4.1 Flash标价$0.147输入/$0.441输出每1M tokens（2026-12-20晚所见）",
-      "signup": "现官方页无免费入口说明，新用户按量付费",
-      "note": "2026-12-20晚间复核仍未恢复免费：定价页全文free仅指存储egress免费，DeepSeek价格较此前记录的$0.103/$0.309已上调。官方未发免费结束公告，若恢复再收回。",
-      "verifiedOn": "2026-12-20"
+      "models": "原免费已下线",
+      "modelIds": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "limits": "112模型付费，无免费额度",
+      "signup": "按量付费充值$10起",
+      "note": "12-24仍无免费，免费页变付费价目，文档残留错误码不复活。",
+      "verifiedOn": "2026-12-24"
     },
     {
       "category": "conditional",
       "name": "OrcaRouter",
       "url": "https://www.orcarouter.ai/offers",
-      "models": "轮换免费阵容，当前公开名单为DeepSeek V4.1 Flash 1214 (Free)与GLM 5.3 Flash (Free)",
+      "models": "DeepSeek 1214 Free、GLM 5.3 Flash Free",
       "modelIds": "deepseek/deepseek-v4.1-flash-1214-free, z-ai/glm-5.3-flash-free",
-      "limits": "$0/token、无试用倒计时；零付费10 RPM/50次/天（通用档端点口径），累计付费≥$20后阶梯提高，以官方端点实时阶梯为准；官方博客称1214-free专属阶梯零消费500次/天、$20后100 RPM/4000次/天，与端点口径冲突待确认",
-      "signup": "注册免绑卡，但always-free模型仅对成熟账号开放：绑定有历史的GitHub账号（或GitHub登录），或工作区有过任意付费；新GitHub账号需等待期",
-      "note": "2026-12-20官方博客（限额读于12-16）称1214-free专属阶梯零消费10 RPM/500次/天、满$20后100 RPM/4000次/天，与12-17端点探针的通用档50次/天冲突，官方称阶梯实时调校，限额数字暂不改、以服务端为准。最低档另有未公布数字的单请求prompt上限（超限400）；模型ID少写-free会静默按付费$0.15/$0.60计费，务必带全。免费名单轮换、不设到期；部分offer有地区限制。官方称prompt默认不记录、不用于训练。",
-      "verifiedOn": "2026-12-20"
+      "limits": "$0；限额口径冲突50/500/800/4000次/天多说，以实际为准",
+      "signup": "须有历史GitHub或任意付费",
+      "note": "12-24无变化。饱和429不回退，少写-free付费。不存提示词不训练。",
+      "verifiedOn": "2026-12-24"
     },
     {
       "category": "conditional",
       "name": "NVIDIA NIM",
       "url": "https://build.nvidia.com/models?filters=playgroundType%3Aplaygroundtype_chat&label=chat%2Creasoning%2CText-to-Text",
-      "models": "DeepSeek V4.1 Flash免费端点已弃用未恢复；官方目录仍确认GLM 5.3 Flash为Free Endpoint",
-      "modelIds": "z-ai/glm-5.3-flash；已弃用 deepseek-ai/deepseek-v4.1-flash",
-      "limits": "官方FAQ口径（搜索摘要可见、正文未直读到）称多数模型最高40 RPM、无按token计费，个人限额以账号dashboard为准",
-      "signup": "NVIDIA账号/Developer Program，生成API Key",
-      "note": "2026-12-17复核：GLM 5.3 Flash官方页仍写free API endpoint、未公布结束日期；DeepSeek V4.1 Flash无恢复免费证据，维持弃用。免费端点属试用性质、模型可无预警下线，稳定性差；部分免费端点会记录会话用于安全与改进，勿提交机密数据。",
-      "verifiedOn": "2026-12-17"
+      "models": "GLM 5.3 Flash Free Endpoint，DeepSeek已弃用",
+      "modelIds": "z-ai/glm-5.3-flash",
+      "limits": "未公布具体限额，以dashboard为准",
+      "signup": "NVIDIA账号生成Key",
+      "note": "12-24 GLM仍免费端点，DeepSeek未恢复。试用可下线，勿交机密。",
+      "verifiedOn": "2026-12-24"
     },
     {
       "category": "tight",
       "name": "Numes",
       "url": "https://numes.ai/docs/models",
-      "models": "零价offer的:free模型，名单随独立provider上下架波动，官方未固定列出当前免费名单",
-      "modelIds": "author/model:free 格式，以登录后GET /models当期为准",
-      "limits": "官方未公布具体数字；免费请求单独限速，超限429；无免费端点返回404、端点不可用返回503，均不回退付费",
-      "signup": "注册并验证邮箱、创建inference key；免费请求无需充值，未验证邮箱返回403",
-      "note": "2026-12-15晚间官方文档无变化。供给来自provider自定$0 offer，首token延迟曾达50-85秒，隐私政策逐provider不同。",
-      "verifiedOn": "2026-12-15"
+      "models": "零价:free模型名单波动",
+      "modelIds": "author/model:free",
+      "limits": "未公布数字，429限速，404/503不回退付费",
+      "signup": "注册验证邮箱建key无需充值",
+      "note": "12-24无变化，延迟曾50-85秒，隐私逐provider不同。",
+      "verifiedOn": "2026-12-24"
     },
     {
       "category": "conditional",
       "name": "OpenCode Zen / Console",
       "url": "https://opencode.ai/docs/console/models/#free-models",
-      "models": "12个限时免费（2026-12-22官方名单）：DeepSeek V4.1 Flash 1214 Free、MiMo-V2.6-Flash Free、Nemotron 3.5 Lightning/Super VL Free、Big Pickle、Tidepool Alpha Free、Iceman Free、Flint 1.1 Free、Muse Ember 1.1 Free、SubQ Savant 1.4 Free、Hy4 flash Free、Jev 1.13 Free",
-      "modelIds": "big-pickle, muse-ember-1.1-free, tidepool-alpha-free, iceman-free, deepseek-v4.1-flash-free, hy4-flash-free, mimo-v2.6-flash-free, nemotron-3.5-lightning-free, nemotron-3.5-super-vl-free, jev-1.13-free, flint-v1.1-free, subq-savant-1.4-free",
-      "limits": "官方未公布统一日限额；个别模型有未公布数字的每日上限（如SubQ Savant 1.4 Free）；全部限时免费、未公布结束日期",
-      "signup": "免费模型在OpenCode内使用、无需账号；免费层聊天模型只能在OpenCode内用，其他客户端即使有Console Key也返回403",
-      "note": "2026-12-22名单仍12个，Muse Ember 1.1 Free的ID已确认为muse-ember-1.1-free。隐私分化：DeepSeek/Hy4零保留不训练；Big Pickle/Tidepool/Iceman/Flint免费期数据可能用于改进模型（Flint保留30天）；Nemotron经NVIDIA试用条款记录使用；Muse Ember不用于训练、保留30天且仅某些地区可用；SubQ Savant不用于训练但请求会被保留、可能被供应商审查。",
-      "verifiedOn": "2026-12-22"
+      "models": "11个限时免费，SubQ已下线",
+      "modelIds": "big-pickle, deepseek-v4.1-flash-free, mimo-v2.6-flash-free, jev-1.13-free, flint-v1.1-free",
+      "limits": "未公布统一日限额与结束日",
+      "signup": "OpenCode内使用无需账号，其他客户端403",
+      "note": "12-24名单12变11。部分模型数据可用于改进，Nemotron记录使用。",
+      "verifiedOn": "2026-12-24"
     },
     {
       "category": "tight",
       "name": "UnoRouter",
       "url": "https://unorouter.com/en/models/deepseek",
-      "models": ":free模型目录213个模型/104个免费（2026-12-22晚官方首页实时计数）；当前无DeepSeek模型免费",
-      "modelIds": "以:free结尾ID为准（当前DeepSeek无免费ID）；Base URL https://api.unorouter.com/v1",
-      "limits": "官方明示每模型每用户约1次/分钟，超限429；上游池打干返回503/busy",
-      "signup": "Discord/GitHub/Google注册、建Key，无需信用卡",
-      "note": "2026-12-22晚目录由今早207/104变为213/104（总数+6、免费数不变，实时变动）；官方DeepSeek免费页仍明示当前无DeepSeek模型免费，DeepSeek免费容量时有时无、稳定性差。隐私：网关称不存提示词、不训练，但部分上游会保留或用输入训练，勿输入敏感数据。未公布结束日期。",
-      "verifiedOn": "2026-12-22"
+      "models": "216模型105免费，DeepSeek免费多数busy",
+      "modelIds": "deepseek-v4.1-flash:free",
+      "limits": "约1次/分钟/免费模型，429/503；当前216个模型中105个免费",
+      "signup": "注册建Key无需信用卡",
+      "note": "12-25目录221/109降至216/105，deepseek-v4.1-flash:free仍不在busy区、其余DeepSeek :free多busy，稳定性差随时波动。部分上游训练输入勿输敏感。",
+      "verifiedOn": "2026-12-25"
     },
     {
       "category": "conditional",
       "name": "Experiential Labs (xplabs)",
       "url": "https://www.experientiallabs.ai/pricing",
-      "models": "GPT-6 Luna、DeepSeek V4.1 Flash 1017、Clef（决策端点）",
-      "modelIds": "gpt-6-luna, deepseek-v4.1-flash-1017, clef",
-      "limits": "Free档$0/月；核心模型共享1M tokens/天，每模型10 RPM、250K TPM，全局240 RPM、4M TPM",
-      "signup": "注册Free档后须完成$1银行卡验证hold才能解锁免费核心模型，官方称hold自动释放；仅邮箱验证不能解锁",
-      "note": "2026-12-15晚间定价页无变化。隐私：免费套餐以内容纳入Data Licensing Program为交换，去标识化数据可授权第三方（含AI开发者）并无限期保留，存储的提示词/回复可进入训练数据集；零保留仅Pro起。敏感内容慎用。未公布结束日期。",
-      "verifiedOn": "2026-12-15"
+      "models": "GPT-6 Luna、DeepSeek Flash Latest 1214、Clef",
+      "modelIds": "gpt-6-luna, deepseek-flash-latest, clef",
+      "limits": "共享1M tokens/天，每模型10 RPM",
+      "signup": "须1美元卡验证hold",
+      "note": "12-25免费DeepSeek由1017换代为deepseek-flash-latest(1214)。免费数据可授权第三方并进训练集，敏感慎用。",
+      "verifiedOn": "2026-12-25"
     },
     {
       "category": "conditional",
       "name": "Openference",
       "url": "https://openference.com/free-ai-api",
-      "models": "DeepSeek V4.1 Flash 1017 Free（至2026-12-31）、DeepSeek V4.1 Flash 1214 Free（至2027-01-31）、Qwen4 35B A3B Uncensored Free（至2026-12-31）",
-      "modelIds": "DeepSeek-V4.1-Flash-1017-Free, DeepSeek-V4.1-Flash-1214-Free, Qwen4-35B-A3B-Uncensored-Free",
-      "limits": "免费调用不扣额度；共享30 RPM（含付费请求）及并发/fair-use限制、每日额度未公布数额，超限429；仅支持流式，非流式400",
-      "signup": "注册建Key；无套餐账户须有至少$1 credits余额在账（免费调用不消耗），否则402；套餐用户免余额",
-      "note": "2026-12-20晚间官方免费页已改为3 models are free：Inkling-2-Mini-Uncensored-Free已不在名单（原定至2026-12-31，属提前下线，页面未说明原因、未列入Already over）。其余3个及日期不变。GLM-5.3-Flash-Free已于2026-12-04结束。",
-      "verifiedOn": "2026-12-20"
+      "models": "DeepSeek 1214至2027-01-31、Qwen4至2026-12-31，1017已结束",
+      "modelIds": "DeepSeek-V4.1-Flash-1214-Free, Qwen4-35B-A3B-Uncensored-Free",
+      "limits": "共享30 RPM，仅流式，不扣额度",
+      "signup": "无套餐须至少1美元余额在账",
+      "note": "12-24免费3变2，1017最后免费日2026-12-22，docs口径冲突以免费页为准。",
+      "verifiedOn": "2026-12-24"
     },
     {
       "category": "dead",
@@ -153,23 +153,23 @@
       "category": "dead",
       "name": "UnleashedAPI",
       "url": "https://unleashedapi.com/get-started.html",
-      "models": "无免费模型（原免费档已不在官方页出现）",
+      "models": "无免费模型",
       "modelIds": "",
-      "limits": "无免费额度；付费最低Plus $9/月",
-      "signup": "新账户必须选付费套餐，邮箱注册并以银行卡或加密货币付款后激活",
-      "note": "2026-12-15晚间复核仍未恢复免费：官方Get Started页明示新账户从付费套餐开始，套餐表无Free档（Plus $9/Pro $19/Max $39/Unleashed $100每月）。老免费账户是否保留官方未说明。",
-      "verifiedOn": "2026-12-15"
+      "limits": "Plus 9美元/月起",
+      "signup": "付费后激活",
+      "note": "12-24仍无免费计划。",
+      "verifiedOn": "2026-12-24"
     },
     {
       "category": "tight",
       "name": "Token Harbor",
       "url": "https://tokenharbor.ai/pricing",
-      "models": "DeepSeek V4.1 Flash、MiMo V2.6 Flash（轮换阵容）",
+      "models": "DeepSeek、MiMo Flash轮换",
       "modelIds": "deepseek-v4.1-flash:free",
-      "limits": "Free档$0/月，免费额度滚动7天重置（数额未公布，仪表盘显示百分比）；免费账户API限速60请求/分钟、1,800请求/小时",
-      "signup": "注册免费账户、无需绑卡，在仪表盘opt-in开启免费模型后用:free ID调用",
-      "note": "2026-12-19晚间定价页无变化。地区限制已确认：官方FAQ明示中国大陆、香港、澳门等地不可用，付费计划不绕过。免费路线默认关闭须opt-in，开启后提示词与回复可能被保留（归档最长24个月）并由工作人员阅读，上游可按条款使用包括训练。未公布结束日期。",
-      "verifiedOn": "2026-12-19"
+      "limits": "滚动7天额度未公布数额，60/分钟1800/小时",
+      "signup": "免绑卡opt-in开启",
+      "note": "12-24无变化。大陆港澳不可用。opt-in后可保留阅读上游可训练，部分账户无额度。",
+      "verifiedOn": "2026-12-24"
     },
     {
       "category": "excluded",
@@ -1712,15 +1712,15 @@
       "verifiedOn": "2026-12-07"
     },
     {
-      "category": "onetime",
+      "category": "conditional",
       "name": "dl.new",
-      "url": "https://dl.new/pricing",
-      "models": "DeepSeek V4.1 Flash",
-      "modelIds": "",
-      "limits": "新账号 GitHub 登录免卡得 10M token 一次性试用；首次触顶一次性补 50M token",
-      "signup": "GitHub 登录，无需信用卡（会核查账号年龄防滥用）",
-      "note": "定价页仍列 Free $0、每周 10M DeepSeek，但条款页（2026-11-26 更新）称旧免费档已于 2026-12-04 00:00 UTC 结束、现为一次性 10M token 免卡试用；两处官方口径冲突，暂按一次性收录，待官方统一后再改。仅支持 macOS/Linux，须经 dl 安装器接入 Claude Code / OpenCode 等 coding agent；模型由第三方推理商提供、非自有托管；免费额度仅限 DeepSeek V4.1 Flash。",
-      "verifiedOn": "2026-12-07"
+      "url": "https://dl.new/free",
+      "models": "DeepSeek V4.1 Flash 1214（免费档仅此模型）",
+      "modelIds": "deepseek/deepseek-v4.1-flash-1214",
+      "limits": "每周10M tokens（95.5% caching口径：缓存输入按2%计、新鲜输入与输出全额计，缓存命中低实际更少，约100-130次agent请求/周）；周一00:00 UTC重置，用完暂停不超额扣费；免费路由速度下限60 tok/s",
+      "signup": "GitHub登录无需绑卡，查账号年龄防滥用，每人一个免费账号；dl.new/keys建key，OpenAI兼容 https://api.dl.new/v1",
+      "note": "12-24官方免费页确认每周10M为现行免费档（此前与条款页口径冲突暂记一次性，现改有条件）。请求由Inferact、Relace、DeepInfra、Open Relay等第三方推理商承接，敏感内容慎发。未公布结束日期。",
+      "verifiedOn": "2026-12-24"
     },
     {
       "category": "onetime",
@@ -2749,12 +2749,12 @@
       "category": "conditional",
       "name": "Munito AI",
       "url": "https://docs.munito.ai/rate-limits",
-      "models": "DeepSeek V4.1 Flash 1017、GLM 5.3 Flash、DeepSeek V4 Flash、DeepSeek V4.1 Flash 1017 Abliterated（去审查版）及其他聊天模型",
-      "modelIds": "deepseek-ai/deepseek-v4.1-flash-1017, zai-org/glm-5.3-flash, deepseek-ai/deepseek-v4-flash, munito/deepseek-v4.1-flash-1017-abliterated",
-      "limits": "免费档每组织每模型每日：上述4个指定模型各200万tokens/天，其他聊天模型各400万tokens/天；输入（含缓存读）+输出均计数，00:00 UTC重置；单请求总上下文上限256K tokens",
-      "signup": "新账号需验证手机号；官方定价页称余额为零时继续用免费档，无充值门槛",
-      "note": "2026-12-20补录，官方限额页（2026-12-14更新）已复核。免费档跑在闲置产能、优先级低于付费流量，无免费产能时返回503，额度大但稳定性不能保证，故归conditional。含abliterated去审查变体，介意者避开该ID。",
-      "verifiedOn": "2026-12-20"
+      "models": "DeepSeek V4.1 Flash 1214/1017、GLM 5.3 Flash、DeepSeek V4 Flash及其他聊天模型",
+      "modelIds": "deepseek-ai/deepseek-v4.1-flash-1214, deepseek-ai/deepseek-v4.1-flash-1017, zai-org/glm-5.3-flash, deepseek-ai/deepseek-v4-flash",
+      "limits": "每组织每模型每日：上述4个各100万tokens/天，其他聊天模型各400万/天；输入（含缓存读全额）+输出计数，00:00 UTC重置；单请求上下文上限256K；去审查版无免费档返403",
+      "signup": "注册需验证手机号；余额为零可继续用免费档，无充值门槛",
+      "note": "12-24按官方限额页（2026-12-22更新）修正：指定模型由200万/天降至100万/天，新增1214。免费档跑闲置产能、优先级低于付费，无产能503/429，稳定性不保证。未公布结束日期。",
+      "verifiedOn": "2026-12-24"
     },
     {
       "category": "excluded",
@@ -2975,6 +2975,281 @@
       "signup": "无法证实",
       "note": "排除原因：2026-12-19 Threads仅有控制台截图，搜索引擎无该站官方价格/文档页索引，免费与否、限额、注册条件全部无法证实，避免重复踩坑先排除，有官方页再复核。",
       "verifiedOn": "2026-12-22"
+    },
+    {
+      "category": "tight",
+      "name": "Poixe AI",
+      "url": "https://poixe.com/products/free",
+      "models": "官方称185个模型中106个可免费调用，分大杯/小杯免费组及CLI2API（Claude Code/Codex协议）免费资源，名单以站内当期为准",
+      "modelIds": ":free后缀ID，官方示例 claude-3-5-haiku-20241022:free；Base URL https://api.poixe.com/v1",
+      "limits": "未充值Level 0：大杯2 rpm/5 rpd、每请求4,000输入/2,000输出；小杯20 rpm/50 rpd、4,000/4,000；CLI2API Claude Code 200 rpd、2M tpd，Codex 1,000 rpd、10M tpd；每日刷新",
+      "signup": "注册建Key即可，未充值档可用，充值只提高大/小杯日请求数",
+      "note": "2026-12-23核官方免费页（页面抓取为2026-12-04版，口径与近期快照一致）。官方明示免费仅用于测试与集成验证、非付费保障、可随时调整；4K输入上限很紧。第三方中转，提示词经第三方，敏感内容慎用。未公布结束日期。",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "category": "conditional",
+      "name": "ModelScope 魔搭 API-Inference",
+      "url": "https://modelscope.cn/docs/model-service/API-Inference/limits",
+      "models": "魔搭平台精选开源LLM/多模态/AIGC模型（带API Inference标识者），名单随社区热度演进，旧模型可能逐步下线",
+      "modelIds": "以魔搭模型页当期API Inference示例为准",
+      "limits": "免费体验、非商业无SLA；按魔粒计：轻量模型约0.5/次、标准约1/次、旗舰约2/次；并发按平台负载动态限流、保单并发。官方limits页未公布每日魔粒发放数，不写第三方数字",
+      "signup": "须绑定已实名认证的阿里云账号才能正常使用API Inference",
+      "note": "2026-12-23官方文档确认免费供开发者体验。适合轻量体验，不适合高并发/线上任务。未公布结束日期。",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "category": "onetime",
+      "name": "Sakana Code (Sakana AI)",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "models": "Fugu Max v2（Sakana Code默认模型，亦可经Sakana API调用）",
+      "modelIds": "",
+      "limits": "一次性$10 credits，活动至2027-01-31、送完为止（官网口径）；Fugu Max v2付费价$1.0/$4.5每1M tokens输入/输出",
+      "signup": "在Sakana API Platform注册/登录Sakana账号领取（是否需绑卡官网发布页未明示）",
+      "note": "编程Agent（macOS桌面、macOS/Linux CLI）配套限时赠额，非长期免费档；资格/有效期细则见官网Credit Supplemental Terms，本轮未核。二手称前5,000账号、赠额1个月有效，未经官网证实，不作准。",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "category": "excluded",
+      "name": "IndusRouter",
+      "url": "https://www.indusrouter.com/",
+      "models": "官网称免费档为一个文本模型（未点名）；目录含DeepSeek V4.1 Flash等，均付费价",
+      "modelIds": "deepseek-v4.1-flash（付费价目$0.075/$0.3每1M tokens）",
+      "limits": "官网仅注册送500 credits（1,000 credits=$1，折合$0.50，一次性），免费档5请求/分钟；无每天1M tokens",
+      "signup": "注册即得、无需绑卡（官网明示）",
+      "note": "排除：Threads 2026-12-21宣称每天1M DeepSeek tokens、免充值、至2027-01-31，2026-12-23官网首页与模型页均无此说法，模型页全为付费价，社媒名不副实；官网实际仅$0.50一次性赠额。聚合中转（上游含router.cheap），官网称不存提示词、不训练。官方Build Challenge至2026-12-28前10名奖每天10M×30天，非注册即得。",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "category": "tight",
+      "name": "Opper AI",
+      "url": "https://opper.ai/google/gemma-4-31b-it",
+      "models": "Gemma 4 31B IT（输入/输出均标Free）、Gemma 4 26B A4B IT同样标免费",
+      "modelIds": "gemma-4-31b-it；Base URL https://api.opper.ai/v3/compat（OpenAI兼容）",
+      "limits": "官方未公布免费模型的请求/token上限；上下文262K、最大输出8K；缓存读$0.01/1M tokens",
+      "signup": "注册无需信用卡，立即给API key",
+      "note": "2026-12-23新收录，官方模型页核实：免费模型在playground和API都能用，付费模型才需绑卡。隐私：官方称默认不用于训练，各路由零数据保留情况不一，Google Cloud路由会保留提示词做滥用监控。未实测注册，地区限制官方页未见说明，未公布结束日期。",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "category": "tight",
+      "name": "Mixlayer",
+      "url": "https://www.mixlayer.com/inference/serverless",
+      "models": "Qwen 3.5 4B（唯一免费模型，4B小模型；其余按量付费）",
+      "modelIds": "qwen/qwen3.5-4b-free；Base URL https://mixlayer.ai/v1",
+      "limits": "官方只说free、rate-limited，具体限速数字未公布",
+      "signup": "注册建Key后用免费模型ID调用（官方页未写充值门槛）",
+      "note": "2026-12-23新收录，官方页核实：示例即用免费模型，标free、rate-limited。隐私：官方称默认Zero Data Retention，提示词与输出内存处理后丢弃，美国推理。未实测注册，地区限制未见说明，未公布结束日期。",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "category": "onetime",
+      "name": "VLM Run",
+      "url": "https://vlm.run/pricing",
+      "models": "VLM Run Orion 2系列（视觉/文档/音视频向，非通用聊天大模型；auto输入$0.30/输出$2.50每1M，pro $1.00/$10.00）",
+      "modelIds": "vlmrun-orion-2:fast, vlmrun-orion-2:auto, vlmrun-orion-2:pro",
+      "limits": "Starter $0/月，注册送$10余额（一次性，官方未写有效期/活动结束日）；上限10请求/分钟，无平台费、无最低消费",
+      "signup": "注册Starter免费档即得$10余额，无需绑卡",
+      "note": "2026-12-23新收录，官方定价页核实：每账户$10起始余额、无需绑卡。隐私：零数据保留只在Pro/Enterprise档，Starter未承诺。未实测注册，地区限制未见说明。",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "category": "onetime",
+      "name": "AblitLLM",
+      "url": "https://ablitllm.com/",
+      "models": "Ablit DS Flash（DeepSeek V4.1 Flash 1214去拒绝版，$0.70/$1.40每1M）、Ablit GLM Max（GLM-5.3去拒绝版，$2.70/$4.30）",
+      "modelIds": "官方首页未明示模型ID（文档称模型列表公开免key），以官方文档为准；OpenAI兼容",
+      "limits": "Free档$0，Google注册送$1.00额度（一次性）；之后按量预付$5起、额度不过期",
+      "signup": "Google注册送$1额度，无需绑卡",
+      "note": "2026-12-23新收录（freellmapi.link 12-22新增），官方页核实。属去审查/去拒绝模型渠道，注意性质与合规。隐私：官方称不把请求/回答文本写盘，只存模型、token数、费用、时间。未实测注册，地区限制未见说明。",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "category": "conditional",
+      "name": "Lyceum",
+      "url": "https://lyceum.technology/magazine/eu-llm-inference-providers-with-free-pocs-or-trial-credits/",
+      "models": "含GLM-5.3、Kimi K3等（官方页所列）",
+      "modelIds": "本轮未核对具体模型ID，以官方模型页为准",
+      "limits": "新账户$20额度，官方称额度不过期；须先过卡验证（Stripe保存支付方式、不扣款）",
+      "signup": "注册后须绑卡验证（不扣款）才得$20额度",
+      "note": "2026-12-23新收录（有条件）：$20额度但绑卡验证门槛对国内用户不友好。隐私：官方称不存提示词、不用于训练，服务器在巴黎/芬兰。未实测注册，地区限制未见说明。",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "category": "conditional",
+      "name": "Neuralwatt",
+      "url": "https://neuralwatt.com/faq",
+      "models": "官方FAQ未列具体试用模型，以控制台当期名单为准",
+      "modelIds": "以官方控制台为准；Base URL https://api.neuralwatt.com/v1",
+      "limits": "新账户余额$0，添加支付方式后得$5.00试用额度、30天有效、不扣款；试用档限额低于正式档（具体数字官方FAQ未给）",
+      "signup": "注册后添加支付方式得$5试用额度（30天有效）",
+      "note": "2026-12-23新收录（有条件）：须绑支付方式才得$5试用额度，部分第三方资料仍写$1，以官方FAQ现行$5为准。未实测注册，地区限制未见说明。",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "category": "excluded",
+      "name": "Telnyx Inference",
+      "url": "https://telnyx.com/pricing/inference-api",
+      "models": "推理API按量付费模型（无证实的免费额度）",
+      "modelIds": "",
+      "limits": "官方推理定价页通篇按量付费（如DeepSeek V4.1 Flash 1017输入$0.300/输出$1.200每1M），Pay As You Go需绑卡在档",
+      "signup": "按量付费须绑卡",
+      "note": "排除（2026-12-23核实）：聚合清单称新账户$5免费额度、无需绑卡，但官方推理定价页无此说明且明说需Card on file；$5 testing credit只在官方电话验证类页面出现，未证实可用于推理API。名不副实/无法证实，避免重复踩坑。",
+      "verifiedOn": "2026-12-23"
+    },
+    {
+      "category": "tight",
+      "name": "Free.ai",
+      "url": "https://free.ai/developer/",
+      "models": "自托管模型含Qwen4 35B，auto路由，与freeai.com不同",
+      "modelIds": "auto, auto-coding, auto-reasoning, auto-fast",
+      "limits": "每日30000免费tokens仅自托管，1000请求/月60/分钟",
+      "signup": "邮箱注册确认免绑卡生成key",
+      "note": "社媒线索官方核实新收录，premium须购token，API视频需余额。",
+      "verifiedOn": "2026-12-24"
+    },
+    {
+      "category": "onetime",
+      "name": "Oathbreaker AI",
+      "url": "https://oathbreaker.ai/pricing",
+      "models": "去审查版GLM、DeepSeek、Kimi、Qwen4",
+      "modelIds": "oathbreaker-glm-5.3, oathbreaker-deepseek-v4.1-flash",
+      "limits": "首个key一次性0.10美元试用，充值5美元起",
+      "signup": "注册免绑卡建首个key",
+      "note": "新收录额度小。1214免费至12-24仅限付费会员。",
+      "verifiedOn": "2026-12-24"
+    },
+    {
+      "category": "tight",
+      "name": "NLP Cloud",
+      "url": "https://nlpcloud.com/",
+      "models": "GPT-OSS 120B、LLaMA 405B、ChatDolphin等",
+      "modelIds": "",
+      "limits": "Free plan吞吐很有限，未公布数字",
+      "signup": "Free plan免信用卡",
+      "note": "新收录。称不看不存不训练。",
+      "verifiedOn": "2026-12-24"
+    },
+    {
+      "category": "excluded",
+      "name": "Wafer",
+      "url": "https://www.wafer.ai/pricing",
+      "models": "未公布注册免费模型",
+      "modelIds": "",
+      "limits": "1000-10000美元credits须申请",
+      "signup": "申请审核优先VC创业公司",
+      "note": "排除：非注册即得。",
+      "verifiedOn": "2026-12-24"
+    },
+    {
+      "category": "excluded",
+      "name": "Arkane Cloud",
+      "url": "https://arkanecloud.com/pricing/",
+      "models": "Ministral、Gemma等标Free",
+      "modelIds": "",
+      "limits": "免费仅playground 10次/天，API须充值",
+      "signup": "API须先充值",
+      "note": "排除：免费不适用API。",
+      "verifiedOn": "2026-12-24"
+    },
+    {
+      "category": "excluded",
+      "name": "BAI (b.ai)",
+      "url": "https://b.ai/",
+      "models": "聚合站称限时免费未证实",
+      "modelIds": "",
+      "limits": "官方未公布",
+      "signup": "官方未公布",
+      "note": "排除：官网无免费定价限额信息无法证实。",
+      "verifiedOn": "2026-12-24"
+    },
+    {
+      "category": "conditional",
+      "name": "Samudra Inference",
+      "url": "https://samudracorp.web.id/docs/en/",
+      "models": "DeepSeek V4.1 Flash、GPT-OSS 120B（每日免费）；Hy4 Flash共享池",
+      "modelIds": "deepseek-v4.1-flash:free, openai-gpt-oss-120b:free",
+      "limits": "每日7M tokens两模型共用，00:00 WIB重置不结转，但须账户余额≥Rp5,000（约$0.26）；Telegram一次性3M tokens无需充值；Hy4全站共享100M promo池无需充值、耗尽转付费",
+      "signup": "注册建key；每日额度充值走印尼QRIS/虚拟账户，对大陆用户是实际门槛；Telegram奖需连bot并加群，退群剩余额度作废",
+      "note": "12-23 Threads线索、12-24官方文档核实新收录。每日7M有小额充值门槛且支付渠道限印尼，前100个Gmail免余额名额已满；无充值路线只有Telegram一次性3M与Hy4共享池。忙时503，额度可随时变更/结束，模型跑第三方provider。",
+      "verifiedOn": "2026-12-24"
+    },
+    {
+      "category": "excluded",
+      "name": "hackrouter",
+      "url": "https://hackrouter.ai/terms",
+      "models": "多模型预付费按量计费",
+      "modelIds": "",
+      "limits": "预付费按token计费，仅新账号一次性试用credit（金额官网未确认）",
+      "signup": "注册充值后使用",
+      "note": "排除：官方条款明示服务不在中国大陆提供（The Service is not offered in mainland China），且无持续免费档、仅一次性试用金。12-24官方条款核实。",
+      "verifiedOn": "2026-12-24"
+    },
+    {
+      "category": "tight",
+      "name": "Kenari",
+      "url": "https://kenari.id/en/docs/free-models",
+      "models": ":free后缀免费模型、kenari-free自动路由",
+      "modelIds": "glm-4-7-flash:free, kenari-free",
+      "limits": "官方未公布固定数字，有每分钟+每日限额，以公开pricing接口free_tier为准，超限429",
+      "signup": "注册零余额可调用，无需充值",
+      "note": "12-25新收录，官方文档确认:free模型Rp0、best-effort。印尼市场网关，充值以印尼盾计。聚合站称50次/天5RPM未在官方文档证实，不采信。",
+      "verifiedOn": "2026-12-25"
+    },
+    {
+      "category": "conditional",
+      "name": "Nutrient AI Gateway",
+      "url": "https://www.nutrient.io/api/pricing/",
+      "models": "Nutrient Small等自有模型，非DeepSeek等热门模型",
+      "modelIds": "",
+      "limits": "Free档每月$5用量，与所有Nutrient API共用同一额度",
+      "signup": "注册无需信用卡，超额预付钱包首充$25",
+      "note": "12-25新收录。无钱包商用受限、Processor输出带水印；额度小且模型非热门，列有条件。",
+      "verifiedOn": "2026-12-25"
+    },
+    {
+      "category": "onetime",
+      "name": "OakLM",
+      "url": "https://oaklm.com/pricing",
+      "models": "平台模型（以官方定价页为准）",
+      "modelIds": "",
+      "limits": "$0.25免费额度，每网络约每月一份、每天限量发放，不保证人人拿到",
+      "signup": "注册无需绑卡，账号可能开局无额度",
+      "note": "12-25新收录，官方明说限量发放、可能没有额度，额度极小。",
+      "verifiedOn": "2026-12-25"
+    },
+    {
+      "category": "onetime",
+      "name": "ZeroLimitAI",
+      "url": "https://www.zerolimitai.com/pricing",
+      "models": "路由OpenRouter/Groq免费模型",
+      "modelIds": "",
+      "limits": "免费试用API key 25次/天、共7天，之后须付费",
+      "signup": "注册试用，之后$19/年起、API需$99/年或$99一次性",
+      "note": "12-25新收录，本质短期试用、额度很小，试用结束即付费。",
+      "verifiedOn": "2026-12-25"
+    },
+    {
+      "category": "tight",
+      "name": "60db",
+      "url": "https://60db.ai/pricing",
+      "models": "Chat (Vyas)等，语音为主",
+      "modelIds": "",
+      "limits": "Free档每月3000 credits，语音/聊天/记忆共用；Chat费率25000 credits/1M token",
+      "signup": "注册无需绑卡",
+      "note": "12-25新收录。按官方费率换算约12万chat token/月（非官方直接公布），LLM额度极小。",
+      "verifiedOn": "2026-12-25"
+    },
+    {
+      "category": "excluded",
+      "name": "Mancer",
+      "url": "https://neuro.mancer.tech",
+      "models": "MythoLite (LLaMA 2 13B)传闻免费",
+      "modelIds": "",
+      "limits": "传闻2560上下文、150输出上限，官方未证实",
+      "signup": "—",
+      "note": "排除：仅聚合站/第三方称免费，未打开官方价格页证实免费条款，且免费模型仅13B小模型、上下文2.5K，实用价值低。",
+      "verifiedOn": "2026-12-25"
     }
   ]
 }
